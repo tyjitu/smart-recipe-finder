@@ -1,0 +1,8082 @@
+[
+  {
+    "name": "Bhuna Khichuri",
+    "cuisine": "Bangladeshi",
+    "minutes": 45,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "rice",
+      "lentil"
+    ],
+    "optional": [
+      "peas"
+    ],
+    "spices": [
+      "turmeric",
+      "cumin"
+    ],
+    "instructions": [
+      "Toast ⅓ cup split mung lentils until nutty. Rinse with ½ cup rice.",
+      "Heat 1 tbsp oil over medium heat. Stir in the spices for 20 seconds, then add the drained grains, 2 cups water and salt. Bring to a boil.",
+      "Cover and simmer on low for 22 minutes until tender. If using peas, stir in ¼ cup during the last 5 minutes. Rest off heat for 8 minutes and fluff."
+    ],
+    "image": "bhuna-khichuri.webp",
+    "amounts": {
+      "rice": "½ cup rice",
+      "lentil": "⅓ cup split mung lentils"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "½ tsp cumin"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "lentil": "mung dal"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "rice",
+      "lentil"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Spiced rice and lentils",
+      "ভুনা খিচুড়ি",
+      "Bhuna Khichdi",
+      "ভুনা খিচুড়ি"
+    ]
+  },
+  {
+    "name": "Murgir Jhol",
+    "cuisine": "Bangladeshi",
+    "minutes": 50,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "potato",
+      "onion"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "ginger",
+      "garlic",
+      "turmeric",
+      "cumin"
+    ],
+    "instructions": [
+      "Heat 1 tbsp oil in a pot over medium heat. Brown 1 sliced onion for 8–10 minutes. Stir in the spices with 2 tbsp water for 1 minute.",
+      "Turn 350 g chicken pieces in the paste until coated. Add 2 cubed potatoes and 1½ cups water.",
+      "Cover and simmer for 25–30 minutes until the potatoes soften and chicken is cooked through.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "murgir-jhol.webp",
+    "amounts": {
+      "chicken": "350 g chicken pieces",
+      "potato": "2 potatoes",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "1 tsp grated ginger",
+      "2 garlic cloves",
+      "¼ tsp ground turmeric",
+      "½ tsp cumin"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "chicken",
+      "potato"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bengali chicken curry",
+      "মুরগির ঝোল",
+      "Murgir Mangsho"
+    ]
+  },
+  {
+    "name": "Dim Bhuna",
+    "cuisine": "Bangladeshi",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "egg",
+      "onion",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "turmeric",
+      "chili powder",
+      "cumin"
+    ],
+    "instructions": [
+      "Hard-boil 4 eggs for 10 minutes, cool and peel. Score the surfaces lightly.",
+      "Brown 1 sliced onion in oil. Cook down 2 chopped tomatoes with the spices until glossy.",
+      "Halve the eggs. Add ¼ cup water to the sauce and simmer for 4 minutes. Nestle the eggs cut side up in the thick sauce and spoon it over them for 2 minutes."
+    ],
+    "image": "dim-bhuna.webp",
+    "amounts": {
+      "egg": "4 eggs",
+      "onion": "1 onion",
+      "tomato": "2 tomatoes"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "¼ tsp chili powder",
+      "½ tsp cumin"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "egg"
+    ],
+    "secondary": [
+      "onion",
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bengali egg curry",
+      "ডিম ভুনা",
+      "Dimer Bhuna"
+    ]
+  },
+  {
+    "name": "Masoor Dal",
+    "cuisine": "Bangladeshi",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "lentil"
+    ],
+    "optional": [
+      "lemon",
+      "mustard seeds"
+    ],
+    "spices": [
+      "garlic",
+      "turmeric",
+      "dried chili"
+    ],
+    "instructions": [
+      "Rinse ¾ cup red lentils and simmer with turmeric in 3 cups water for 18 minutes.",
+      "Whisk until creamy and salt to taste.",
+      "Sizzle sliced garlic and chili in 1 tbsp oil until golden. Pour over the lentils and cover for a minute."
+    ],
+    "image": "masoor-dal.webp",
+    "amounts": {
+      "lentil": "¾ cup split red lentils"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "¼ tsp ground turmeric",
+      "1 dried chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "lentil": "red lentil"
+    },
+    "primary": [
+      "lentil"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Red lentil dal",
+      "মসুর ডাল",
+      "Masoor Daal"
+    ]
+  },
+  {
+    "name": "Aloo Bhorta",
+    "cuisine": "Bangladeshi",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "potato"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "green chili"
+    ],
+    "instructions": [
+      "Boil 3 peeled diced potatoes in salted water until fork tender, about 15 minutes.",
+      "Drain and steam dry for 2 minutes. Mash while warm.",
+      "Knead in minced chili and 2 tsp cooking oil. Shape into small mounds."
+    ],
+    "image": "aloo-bhorta.webp",
+    "amounts": {
+      "potato": "3 potatoes"
+    },
+    "seasoning": [
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "potato"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Mashed potatoes with mustard oil",
+      "আলু ভর্তা",
+      "Alu Vorta"
+    ]
+  },
+  {
+    "name": "Begun Bhorta",
+    "cuisine": "Bangladeshi",
+    "minutes": 40,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "eggplant",
+      "onion"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "garlic",
+      "green chili"
+    ],
+    "instructions": [
+      "Prick 1 large eggplant. Broil on a foil-lined metal tray, turning every 6 minutes until charred and collapsed, about 25 minutes.",
+      "Scoop out the soft flesh and drain for 3 minutes.",
+      "Mash with ½ finely diced onion, crushed spices and a teaspoon of cooking oil."
+    ],
+    "image": "begun-bhorta.webp",
+    "amounts": {
+      "eggplant": "1 large eggplant",
+      "onion": "½ onion"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "eggplant"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Roasted eggplant mash",
+      "বেগুন ভর্তা",
+      "Begun Pora"
+    ]
+  },
+  {
+    "name": "Tomato Bhorta",
+    "cuisine": "Bangladeshi",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "tomato"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "garlic",
+      "dried chili"
+    ],
+    "instructions": [
+      "Blister 4 halved tomatoes cut side down on a hot skillet for 6–8 minutes until soft.",
+      "Toast garlic and chili alongside until fragrant. Peel the garlic.",
+      "Crush everything with salt and a drizzle of cooking oil. Spoon off excess liquid."
+    ],
+    "image": "tomato-bhorta.webp",
+    "amounts": {
+      "tomato": "4 tomatoes"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "1 dried chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "tomato"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Roasted tomato mash",
+      "টমেটো ভর্তা",
+      "Tomato Vorta"
+    ]
+  },
+  {
+    "name": "Shutki Bhorta",
+    "cuisine": "Bangladeshi",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "dried fish",
+      "onion"
+    ],
+    "optional": [
+      "lime"
+    ],
+    "spices": [
+      "garlic",
+      "chili"
+    ],
+    "instructions": [
+      "Rinse 80 g dried fish. Cover with fresh water, simmer for 10 minutes, then drain, cool and carefully remove the bones.",
+      "Fry 1 sliced onion with garlic and chili in oil until golden.",
+      "Add the fish and fry until crisp and cooked through. Pound into coarse flakes with the onion."
+    ],
+    "image": "shutki-bhorta.webp",
+    "amounts": {
+      "dried fish": "80 g dried fish",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "1 chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "dried fish"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Dried fish mash",
+      "শুঁটকি ভর্তা",
+      "Shutki Vorta"
+    ]
+  },
+  {
+    "name": "Chingri Malai Curry",
+    "cuisine": "Bangladeshi",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "coconut milk",
+      "onion"
+    ],
+    "optional": [
+      "lime"
+    ],
+    "spices": [
+      "ginger",
+      "turmeric",
+      "cardamom"
+    ],
+    "instructions": [
+      "Season 300 g peeled shrimp with turmeric and salt.",
+      "Fry 1 grated onion with ginger and cardamom in oil for 6 minutes. Stir in 1 cup coconut milk.",
+      "Simmer gently for 5 minutes. Add shrimp and poach for 3–5 minutes until opaque and firm throughout."
+    ],
+    "image": "chingri-malai-curry.webp",
+    "amounts": {
+      "shrimp": "300 g peeled shrimp",
+      "coconut milk": "1 cup coconut milk",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "1 tsp grated ginger",
+      "¼ tsp ground turmeric",
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "shrimp"
+    ],
+    "secondary": [
+      "coconut milk",
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Prawn coconut curry",
+      "চিংড়ি মালাইকারি",
+      "Chingri Malaikari"
+    ]
+  },
+  {
+    "name": "Lau Chingri",
+    "cuisine": "Bangladeshi",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "bottle gourd",
+      "shrimp"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "cumin",
+      "turmeric",
+      "green chili"
+    ],
+    "instructions": [
+      "Peel and finely shred 500 g bottle gourd.",
+      "Bloom the spices in oil, add gourd and cover for 12 minutes until it releases its juices.",
+      "Uncover and reduce excess liquid for 4–6 minutes. Stir in 180 g peeled shrimp and cook for 3–5 minutes until firm and opaque throughout."
+    ],
+    "image": "lau-chingri.webp",
+    "amounts": {
+      "bottle gourd": "500 g bottle gourd",
+      "shrimp": "180 g peeled shrimp"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp ground turmeric",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "bottle gourd",
+      "shrimp"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bottle gourd with shrimp",
+      "লাউ চিংড়ি",
+      "Lau Chingri Mach"
+    ]
+  },
+  {
+    "name": "Mustard Fish Jhol",
+    "cuisine": "Bangladeshi",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "fish",
+      "mustard paste"
+    ],
+    "optional": [
+      "green chili"
+    ],
+    "spices": [
+      "turmeric",
+      "nigella seeds"
+    ],
+    "instructions": [
+      "Salt 2 fish steaks and dust with turmeric. Sear briefly in oil on both sides.",
+      "Add nigella seeds and 2 tbsp mustard paste loosened with ¾ cup water.",
+      "Cover and gently simmer for 10–14 minutes until the fish flakes. Swirl the pan instead of stirring.",
+      "Check the thickest part of the fish reaches 63°C before serving."
+    ],
+    "image": "mustard-fish-jhol.webp",
+    "amounts": {
+      "fish": "2 fish steaks",
+      "mustard paste": "2 tbsp Bengali mustard paste"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "½ tsp nigella seeds"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "fish"
+    ],
+    "secondary": [
+      "mustard paste"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bengali mustard fish curry",
+      "সরষে মাছ",
+      "Shorshe Mach"
+    ]
+  },
+  {
+    "name": "Rui Macher Jhol",
+    "cuisine": "Bangladeshi",
+    "minutes": 40,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "fish",
+      "potato",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "cumin",
+      "turmeric",
+      "ginger"
+    ],
+    "instructions": [
+      "Dust 2 rohu steaks with turmeric and salt. Sear in oil and set aside.",
+      "Fry 1 wedged potato with cumin and ginger. Crush in 2 tomatoes and add 1 cup water.",
+      "Simmer for 10 minutes. Return the fish and cover for another 8–12 minutes until flaky and the potato is tender.",
+      "Check the thickest part of the fish reaches 63°C before serving."
+    ],
+    "image": "rui-macher-jhol.webp",
+    "amounts": {
+      "fish": "2 rohu steaks",
+      "potato": "1 potato",
+      "tomato": "2 tomatoes"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp ground turmeric",
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "fish"
+    ],
+    "secondary": [
+      "potato",
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Rohu fish curry",
+      "রুই মাছের ঝোল",
+      "Rui Mach Curry"
+    ]
+  },
+  {
+    "name": "Kacha Kola Kofta",
+    "cuisine": "Bangladeshi",
+    "minutes": 55,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "green banana",
+      "chickpea flour",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "ginger",
+      "cumin",
+      "chili powder"
+    ],
+    "instructions": [
+      "Cut 2 peeled green bananas into chunks. Boil for 15–20 minutes until soft. Drain and mash with 3 tbsp chickpea flour and salt.",
+      "Shape small discs and shallow-fry in oil for 4 minutes per side until cooked through.",
+      "Cook 3 grated tomatoes with spices and ½ cup water to a thick gravy. Simmer discs in it for 5 minutes."
+    ],
+    "image": "kacha-kola-kofta.webp",
+    "amounts": {
+      "green banana": "2 green bananas",
+      "chickpea flour": "3 tbsp chickpea flour",
+      "tomato": "3 tomatoes"
+    },
+    "seasoning": [
+      "1 tsp grated ginger",
+      "½ tsp cumin",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "oil for frying",
+      "salt to taste"
+    ],
+    "primary": [
+      "green banana"
+    ],
+    "secondary": [
+      "chickpea flour",
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Green banana kofta curry",
+      "কাঁচকলার কোফতা",
+      "Kanchkolar Kofta"
+    ]
+  },
+  {
+    "name": "Peyaju",
+    "cuisine": "Bangladeshi",
+    "minutes": 65,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "lentil",
+      "onion"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "chili",
+      "turmeric"
+    ],
+    "instructions": [
+      "Rinse ¾ cup split red lentils. Soak in hot water for 35 minutes until soft enough to crush. Drain very well.",
+      "Pulse coarsely and mix with 1 thinly sliced onion, salt and spices.",
+      "Flatten spoonfuls and fry in shallow oil over medium heat for 4 minutes per side until crisp and cooked inside."
+    ],
+    "image": "peyaju.webp",
+    "amounts": {
+      "lentil": "¾ cup split red lentils",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "1 chili",
+      "¼ tsp ground turmeric"
+    ],
+    "pantry": [
+      "oil for frying",
+      "salt to taste"
+    ],
+    "varieties": {
+      "lentil": "red lentil"
+    },
+    "primary": [
+      "lentil"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Lentil onion fritters",
+      "পেঁয়াজু",
+      "Piyaju"
+    ]
+  },
+  {
+    "name": "Beguni",
+    "cuisine": "Bangladeshi",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "eggplant",
+      "chickpea flour"
+    ],
+    "optional": [
+      "rice flour"
+    ],
+    "spices": [
+      "turmeric",
+      "chili powder"
+    ],
+    "instructions": [
+      "Slice 1 small eggplant lengthwise into thin planks and pat dry.",
+      "Whisk ¾ cup chickpea flour with spices, salt and about ½ cup water to coat a spoon.",
+      "Coat each slice and shallow-fry in batches over medium heat for 2–3 minutes per side until the batter is golden and the eggplant soft. Drain on a rack."
+    ],
+    "image": "beguni.webp",
+    "amounts": {
+      "eggplant": "1 small eggplant",
+      "chickpea flour": "¾ cup chickpea flour"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "oil for frying",
+      "salt to taste"
+    ],
+    "primary": [
+      "eggplant"
+    ],
+    "secondary": [
+      "chickpea flour"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Bengali eggplant fritters",
+      "বেগুনি",
+      "Beguni Bhaja"
+    ]
+  },
+  {
+    "name": "Aloo Chop",
+    "cuisine": "Bangladeshi",
+    "minutes": 45,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "potato",
+      "chickpea flour"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "cumin",
+      "green chili"
+    ],
+    "instructions": [
+      "Boil 2 peeled, cubed potatoes until tender, about 15 minutes. Drain, mash with minced chili, toasted cumin and salt, then cool slightly.",
+      "Form 6 patties. Whisk ½ cup chickpea flour with a pinch of salt and enough water for a thick batter.",
+      "Dip patties and shallow-fry in medium-hot oil until the coating is crisp and cooked through."
+    ],
+    "image": "aloo-chop.webp",
+    "amounts": {
+      "potato": "2 potatoes",
+      "chickpea flour": "½ cup chickpea flour"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "1 green chili"
+    ],
+    "pantry": [
+      "oil for frying",
+      "salt to taste"
+    ],
+    "primary": [
+      "potato"
+    ],
+    "secondary": [
+      "chickpea flour"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Bengali potato fritters",
+      "আলুর চপ",
+      "Alur Chop"
+    ]
+  },
+  {
+    "name": "Jhal Muri",
+    "cuisine": "Bangladeshi",
+    "minutes": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "puffed rice",
+      "cucumber",
+      "onion"
+    ],
+    "optional": [
+      "peanut"
+    ],
+    "spices": [
+      "green chili",
+      "roasted cumin"
+    ],
+    "instructions": [
+      "Dry-toast 3 cups puffed rice for 2 minutes and cool.",
+      "Dice ½ cucumber and ½ onion very finely. Toss with chili, salt, cumin and 2 tsp cooking oil.",
+      "Fold in the rice just before serving to keep it crunchy."
+    ],
+    "image": "jhal-muri.webp",
+    "amounts": {
+      "puffed rice": "3 cups puffed rice",
+      "cucumber": "½ cucumber",
+      "onion": "½ onion"
+    },
+    "seasoning": [
+      "1 green chili",
+      "½ tsp roasted cumin"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "puffed rice"
+    ],
+    "secondary": [
+      "cucumber",
+      "onion"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Spicy puffed rice",
+      "ঝালমুড়ি",
+      "Jhalmuri"
+    ]
+  },
+  {
+    "name": "Chotpoti",
+    "cuisine": "Bangladeshi",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "white pea",
+      "potato",
+      "tamarind"
+    ],
+    "optional": [
+      "hard-boiled egg"
+    ],
+    "spices": [
+      "cumin",
+      "chili powder"
+    ],
+    "instructions": [
+      "Simmer 2 cups cooked white peas with 1 diced potato and 1 cup water for 18 minutes.",
+      "Mash a few peas against the pan. Toast the cumin in a dry skillet until fragrant, then grind and mix with the chili powder.",
+      "Mix 1 tbsp tamarind pulp with 3 tbsp water and a pinch of sugar. Swirl through the peas with the spices."
+    ],
+    "image": "chotpoti.webp",
+    "amounts": {
+      "white pea": "2 cups cooked white peas",
+      "potato": "1 potato",
+      "tamarind": "1 tbsp tamarind pulp"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "salt to taste",
+      "pinch of sugar"
+    ],
+    "primary": [
+      "white pea"
+    ],
+    "secondary": [
+      "potato",
+      "tamarind"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Spiced white pea chaat",
+      "চটপটি",
+      "Chotpoti Recipe"
+    ]
+  },
+  {
+    "name": "Boot Bhuna",
+    "cuisine": "Bangladeshi",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chickpea",
+      "onion"
+    ],
+    "optional": [
+      "cucumber",
+      "cilantro"
+    ],
+    "spices": [
+      "cumin",
+      "chili powder",
+      "ginger"
+    ],
+    "instructions": [
+      "Soften 1 diced onion in 1 tbsp oil until brown at the edges.",
+      "Fry the spices for 30 seconds and stir in 2 cups cooked black chickpeas.",
+      "Splash in water, cover for 6 minutes and then fry uncovered until almost dry."
+    ],
+    "image": "boot-bhuna.webp",
+    "amounts": {
+      "chickpea": "2 cups cooked black chickpeas",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp chili powder",
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "chickpea"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Snacks",
+      "Breakfast"
+    ],
+    "aliases": [
+      "Spiced black chickpeas",
+      "বুট ভুনা",
+      "Chola Bhuna"
+    ]
+  },
+  {
+    "name": "Shobji Labra",
+    "cuisine": "Bangladeshi",
+    "minutes": 40,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "pumpkin",
+      "potato",
+      "eggplant"
+    ],
+    "optional": [
+      "peas",
+      "tomato"
+    ],
+    "spices": [
+      "panch phoron",
+      "turmeric"
+    ],
+    "instructions": [
+      "Cut 1 potato, 250 g pumpkin and 1 small eggplant into equal cubes.",
+      "Sizzle the spices in oil. Cook potato with ½ cup water, covered, for 8 minutes.",
+      "Add pumpkin and eggplant. Cover and cook for 12–15 minutes, stirring occasionally, until all the vegetables are soft. Crush a few cubes to bind the stew."
+    ],
+    "image": "shobji-labra.webp",
+    "amounts": {
+      "pumpkin": "250 g pumpkin",
+      "potato": "1 potato",
+      "eggplant": "1 small eggplant"
+    },
+    "seasoning": [
+      "½ tsp panch phoron",
+      "¼ tsp ground turmeric"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "pumpkin",
+      "potato",
+      "eggplant"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bengali mixed vegetable stew",
+      "লাবড়া",
+      "Labra Tarkari"
+    ]
+  },
+  {
+    "name": "Bandhakopi Bhaji",
+    "cuisine": "Bangladeshi",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "cabbage",
+      "potato"
+    ],
+    "optional": [
+      "peas"
+    ],
+    "spices": [
+      "cumin",
+      "turmeric",
+      "green chili"
+    ],
+    "instructions": [
+      "Brown 1 finely diced potato in oil with the spices for 6 minutes.",
+      "Add ½ shredded cabbage and salt. Cover and steam in its juices for 10 minutes.",
+      "Uncover and stir-fry until potato is tender and cabbage tips caramelize."
+    ],
+    "image": "bandhakopi-bhaji.webp",
+    "amounts": {
+      "cabbage": "½ cabbage",
+      "potato": "1 potato"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp ground turmeric",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "cabbage"
+    ],
+    "secondary": [
+      "potato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bengali cabbage stir fry",
+      "বাঁধাকপি ভাজি",
+      "Badhakopi Bhaji"
+    ]
+  },
+  {
+    "name": "Dherosh Bhaji",
+    "cuisine": "Bangladeshi",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "okra",
+      "onion"
+    ],
+    "optional": [
+      "lemon"
+    ],
+    "spices": [
+      "turmeric",
+      "chili flakes"
+    ],
+    "instructions": [
+      "Dry 300 g washed okra thoroughly and slice into coins.",
+      "Cook 1 sliced onion in oil until translucent, then add spices.",
+      "Spread okra in the skillet and fry uncovered for 9 minutes, turning occasionally. Salt at the end."
+    ],
+    "image": "dherosh-bhaji.webp",
+    "amounts": {
+      "okra": "300 g okra",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "¼ tsp chili flakes"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "okra"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bengali okra stir fry",
+      "ঢেঁড়স ভাজি",
+      "Dharosh Bhaji"
+    ]
+  },
+  {
+    "name": "Kumro Bhaji",
+    "cuisine": "Bangladeshi",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "pumpkin"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "nigella seeds",
+      "green chili"
+    ],
+    "instructions": [
+      "Peel 400 g pumpkin and cut into thin batons.",
+      "Heat nigella seeds and slit chili in oil until aromatic. Add pumpkin with salt.",
+      "Cook covered over medium-low heat for 8 minutes. Uncover and brown the edges for 3–4 minutes without breaking the batons."
+    ],
+    "image": "kumro-bhaji.webp",
+    "amounts": {
+      "pumpkin": "400 g pumpkin"
+    },
+    "seasoning": [
+      "½ tsp nigella seeds",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "pumpkin"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Pumpkin stir fry",
+      "কুমড়া ভাজি",
+      "Kumra Bhaji"
+    ]
+  },
+  {
+    "name": "Palong Shaak Bhaji",
+    "cuisine": "Bangladeshi",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "spinach"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "garlic",
+      "dried chili"
+    ],
+    "instructions": [
+      "Wash 350 g spinach and separate chopped stems from leaves.",
+      "Toast sliced garlic and chili in oil. Add stems and sauté for 2 minutes.",
+      "Toss in leaves in handfuls and stir until just wilted. Salt lightly."
+    ],
+    "image": "palong-shaak-bhaji.webp",
+    "amounts": {
+      "spinach": "350 g spinach"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "1 dried chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "spinach"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Garlic spinach stir fry",
+      "পালং শাক ভাজি",
+      "Palong Shak Bhaji"
+    ]
+  },
+  {
+    "name": "Dim Paratha",
+    "cuisine": "Bangladeshi",
+    "minutes": 45,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "flour",
+      "egg",
+      "onion"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "green chili"
+    ],
+    "instructions": [
+      "Knead 1 cup flour with salt, 1 tsp oil and about ⅓ cup water. Rest 10 minutes.",
+      "Roll 2 thin squares. Beat 2 eggs with ½ minced onion and chili.",
+      "Warm a lightly oiled skillet over medium-low heat. Lay one square in it, pour half the filling in the center and fold the edges over it. Cook for 3–4 minutes per side until golden with a firm center. Repeat with the other square.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "dim-paratha.webp",
+    "amounts": {
+      "flour": "1 cup wheat flour",
+      "egg": "2 eggs",
+      "onion": "½ onion"
+    },
+    "seasoning": [
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "egg",
+      "flour"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Breakfast",
+      "Snacks",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Egg paratha",
+      "ডিম পরোটা",
+      "Anda Paratha"
+    ]
+  },
+  {
+    "name": "Chira Doi Kola",
+    "cuisine": "Bangladeshi",
+    "minutes": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "flattened rice",
+      "yogurt",
+      "banana"
+    ],
+    "optional": [
+      "jaggery"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Rinse 1 cup flattened rice briefly and drain for 3 minutes.",
+      "Whisk 1 cup plain yogurt with ground cardamom.",
+      "Slice 2 ripe bananas and layer with rice and yogurt in two bowls."
+    ],
+    "image": "chira-doi-kola.webp",
+    "amounts": {
+      "flattened rice": "1 cup flattened rice",
+      "yogurt": "1 cup plain yogurt",
+      "banana": "2 ripe bananas"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [],
+    "primary": [
+      "flattened rice",
+      "yogurt"
+    ],
+    "secondary": [
+      "banana"
+    ],
+    "meals": [
+      "Breakfast"
+    ],
+    "aliases": [
+      "Flattened rice with yogurt and banana",
+      "চিড়া দই কলা",
+      "Doi Chira"
+    ]
+  },
+  {
+    "name": "Ruti",
+    "cuisine": "Bangladeshi",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "flour"
+    ],
+    "optional": [
+      "butter"
+    ],
+    "spices": [],
+    "instructions": [
+      "Combine 1 cup whole wheat flour with a pinch of salt and about ⅓ cup warm water.",
+      "Knead until smooth, rest 12 minutes and roll into 4 thin circles.",
+      "Cook each on a hot dry griddle until bubbles rise. Flip twice, pressing the edges until cooked through."
+    ],
+    "image": "ruti.webp",
+    "amounts": {
+      "flour": "1 cup whole wheat flour"
+    },
+    "seasoning": [],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "flour"
+    ],
+    "secondary": [],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Whole wheat flatbread",
+      "আটার রুটি",
+      "Chapati"
+    ]
+  },
+  {
+    "name": "Dudh Chitoi",
+    "cuisine": "Bangladeshi",
+    "minutes": 60,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "rice flour",
+      "milk",
+      "jaggery"
+    ],
+    "optional": [
+      "coconut"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Whisk 1 cup rice flour with about 1 cup warm water into a pourable batter and rest 15 minutes.",
+      "Heat a lightly oiled small skillet over medium heat. Pour in ¼ cup batter, cover for 3–4 minutes until the top sets and the base browns, then lift out. Repeat with the remaining batter.",
+      "Simmer 2 cups milk with cardamom. Cool slightly, stir in 3 tbsp grated jaggery and soak the cakes for 10 minutes."
+    ],
+    "image": "dudh-chitoi.webp",
+    "amounts": {
+      "rice flour": "1 cup rice flour",
+      "milk": "2 cups milk",
+      "jaggery": "3 tbsp grated jaggery"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "cooking oil"
+    ],
+    "primary": [
+      "rice flour"
+    ],
+    "secondary": [
+      "milk",
+      "jaggery"
+    ],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Milk soaked rice cakes",
+      "দুধ চিতই",
+      "Dudh Chitoi Pitha"
+    ]
+  },
+  {
+    "name": "Patishapta",
+    "cuisine": "Bangladeshi",
+    "minutes": 45,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "flour",
+      "coconut",
+      "jaggery"
+    ],
+    "optional": [
+      "milk"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Cook 1 cup grated coconut with ⅓ cup jaggery and cardamom until sticky. Cool.",
+      "Whisk ¾ cup flour with about 1 cup water into a thin batter. Rest 10 minutes.",
+      "Swirl a thin layer of batter in a lightly oiled skillet over medium heat. Cook for about 1 minute per side until set. Fill with coconut, roll tightly and repeat."
+    ],
+    "image": "patishapta.webp",
+    "amounts": {
+      "flour": "¾ cup flour",
+      "coconut": "1 cup grated coconut",
+      "jaggery": "⅓ cup jaggery"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "cooking oil"
+    ],
+    "primary": [
+      "flour",
+      "coconut"
+    ],
+    "secondary": [
+      "jaggery"
+    ],
+    "meals": [
+      "Dessert",
+      "Snacks"
+    ],
+    "aliases": [
+      "Coconut filled crepes",
+      "পাটিসাপটা",
+      "Patishapta Pitha"
+    ]
+  },
+  {
+    "name": "Chaler Payesh",
+    "cuisine": "Bangladeshi",
+    "minutes": 55,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "rice",
+      "milk"
+    ],
+    "optional": [
+      "raisin"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Rinse ¼ cup aromatic rice and drain. Bring 3 cups milk to a gentle simmer with cardamom.",
+      "Stir in rice and cook on low for 35 minutes, scraping the bottom often.",
+      "Once the grains are soft add 3 tbsp sugar and stir until thick enough to coat a spoon."
+    ],
+    "image": "chaler-payesh.webp",
+    "amounts": {
+      "rice": "¼ cup aromatic rice",
+      "milk": "3 cups milk"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "3 tbsp sugar"
+    ],
+    "rice_state": "dry",
+    "primary": [
+      "rice",
+      "milk"
+    ],
+    "secondary": [],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Bengali rice pudding",
+      "চালের পায়েস",
+      "Rice Kheer"
+    ]
+  },
+  {
+    "name": "Shemai",
+    "cuisine": "Bangladeshi",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "vermicelli",
+      "milk"
+    ],
+    "optional": [
+      "almond"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Break 80 g thin vermicelli and toast in a dry pan until golden.",
+      "Add 2½ cups warm milk gradually with cardamom and simmer for 8 minutes.",
+      "Stir in 2 tbsp sugar. Remove while slightly loose as it thickens on standing."
+    ],
+    "image": "shemai.webp",
+    "amounts": {
+      "vermicelli": "80 g thin vermicelli",
+      "milk": "2½ cups milk"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "2 tbsp sugar"
+    ],
+    "primary": [
+      "vermicelli",
+      "milk"
+    ],
+    "secondary": [],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Sweet milk vermicelli",
+      "দুধ সেমাই",
+      "Dudh Semai"
+    ]
+  },
+  {
+    "name": "Narkel Naru",
+    "cuisine": "Bangladeshi",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "coconut",
+      "jaggery"
+    ],
+    "optional": [
+      "sesame"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Warm ⅓ cup grated jaggery with 1 tbsp water until smooth.",
+      "Stir in 1 cup grated coconut and cardamom over medium-low heat until the mixture pulls away from the pan.",
+      "Cool until safe to handle. Roll small spoonfuls into firm balls with oiled palms."
+    ],
+    "image": "narkel-naru.webp",
+    "amounts": {
+      "coconut": "1 cup grated coconut",
+      "jaggery": "⅓ cup jaggery"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "cooking oil"
+    ],
+    "primary": [
+      "coconut"
+    ],
+    "secondary": [
+      "jaggery"
+    ],
+    "meals": [
+      "Dessert",
+      "Snacks"
+    ],
+    "aliases": [
+      "Coconut jaggery balls",
+      "নারকেল নাড়ু",
+      "Narkel Ladoo"
+    ]
+  },
+  {
+    "name": "Kolar Bora",
+    "cuisine": "Bangladeshi",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "banana",
+      "flour"
+    ],
+    "optional": [
+      "coconut"
+    ],
+    "spices": [
+      "fennel"
+    ],
+    "instructions": [
+      "Mash 2 ripe bananas with a pinch of salt and crushed fennel.",
+      "Stir in ½ cup flour to form a thick dropping batter.",
+      "Fry tablespoon-sized portions in batches over medium heat, turning for 4–5 minutes until golden. Split one to check the center is cooked through, then drain."
+    ],
+    "image": "kolar-bora.webp",
+    "amounts": {
+      "banana": "2 ripe bananas",
+      "flour": "½ cup flour"
+    },
+    "seasoning": [
+      "½ tsp fennel seeds"
+    ],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "banana"
+    ],
+    "secondary": [
+      "flour"
+    ],
+    "meals": [
+      "Snacks",
+      "Dessert"
+    ],
+    "aliases": [
+      "Banana fritters",
+      "কলার বড়া",
+      "Kolar Boda"
+    ]
+  },
+  {
+    "name": "Chicken Tehari",
+    "cuisine": "Bangladeshi",
+    "minutes": 60,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "rice",
+      "onion"
+    ],
+    "optional": [
+      "yogurt"
+    ],
+    "spices": [
+      "ginger",
+      "garlic",
+      "garam masala"
+    ],
+    "instructions": [
+      "Brown 1 sliced onion in cooking oil. Stir in spices and 300 g boneless chicken cubes.",
+      "Cook covered for 12 minutes. Reduce excess juice, stir in 1 cup rinsed basmati rice and 1½ cups hot salted water.",
+      "Cover on low for 18 minutes until rice is tender and chicken cooked. Rest 10 minutes before fluffing.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "chicken-tehari.webp",
+    "amounts": {
+      "chicken": "300 g boneless chicken",
+      "rice": "1 cup basmati rice",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "1 tsp grated ginger",
+      "2 garlic cloves",
+      "1 tsp garam masala"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "chicken",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bangladeshi chicken tehari",
+      "চিকেন তেহারি",
+      "Chicken Tehri"
+    ]
+  },
+  {
+    "name": "Beef Kala Bhuna",
+    "cuisine": "Bangladeshi",
+    "minutes": 120,
+    "difficulty": "Hard",
+    "servings": 2,
+    "required": [
+      "beef",
+      "onion"
+    ],
+    "optional": [
+      "lime"
+    ],
+    "spices": [
+      "ginger",
+      "garlic",
+      "cumin",
+      "clove"
+    ],
+    "instructions": [
+      "Rub 400 g stewing beef with spices and salt. Brown 2 sliced onions in cooking oil.",
+      "Cut beef into 2 cm cubes before adding it to the onions. Cook until juices reduce. Add 1½ cups water and simmer covered for about 80 minutes until fork-tender, adding water as needed.",
+      "Uncover and fry slowly, scraping up browned bits with small splashes of water until the coating is very dark."
+    ],
+    "image": "beef-kala-bhuna.webp",
+    "amounts": {
+      "beef": "400 g stewing beef",
+      "onion": "2 onions"
+    },
+    "seasoning": [
+      "1 tsp grated ginger",
+      "2 garlic cloves",
+      "½ tsp cumin",
+      "2 whole cloves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "beef"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Chittagong black beef curry",
+      "গরুর কালা ভুনা",
+      "Gorur Kala Bhuna"
+    ]
+  },
+  {
+    "name": "Aloo Gobi",
+    "cuisine": "Indian",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "potato",
+      "cauliflower"
+    ],
+    "optional": [
+      "peas"
+    ],
+    "spices": [
+      "turmeric",
+      "cumin",
+      "ginger"
+    ],
+    "instructions": [
+      "Sizzle cumin and ginger in oil. Brown 2 diced potatoes for 6 minutes.",
+      "Add ½ cauliflower in small florets, turmeric, salt and ¼ cup water.",
+      "Cover for 14 minutes until tender. Uncover and roast the edges in the pan."
+    ],
+    "image": "aloo-gobi.webp",
+    "amounts": {
+      "potato": "2 potatoes",
+      "cauliflower": "½ cauliflower"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "½ tsp cumin",
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "potato",
+      "cauliflower"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Potato cauliflower curry",
+      "আলু ফুলকপির তরকারি",
+      "Aloo Gobhi"
+    ]
+  },
+  {
+    "name": "Chana Masala",
+    "cuisine": "Indian",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chickpea",
+      "tomato",
+      "onion"
+    ],
+    "optional": [
+      "lime"
+    ],
+    "spices": [
+      "garam masala",
+      "cumin",
+      "garlic"
+    ],
+    "instructions": [
+      "Soften 1 minced onion in oil over medium heat for 6 minutes. Stir in garlic and spices for 30 seconds until fragrant.",
+      "Grate in 3 tomatoes and cook until jammy. Add 2 cups cooked chickpeas and ½ cup water.",
+      "Simmer 10 minutes, crushing a few chickpeas to thicken the sauce."
+    ],
+    "image": "chana-masala.webp",
+    "amounts": {
+      "chickpea": "2 cups cooked chickpeas",
+      "tomato": "3 tomatoes",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "1 tsp garam masala",
+      "½ tsp cumin",
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "chickpea"
+    ],
+    "secondary": [
+      "tomato",
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Indian chickpea curry",
+      "ছোলার মসলা",
+      "Chole Masala"
+    ]
+  },
+  {
+    "name": "Palak Paneer",
+    "cuisine": "Indian",
+    "minutes": 35,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "spinach",
+      "paneer"
+    ],
+    "optional": [
+      "cream"
+    ],
+    "spices": [
+      "garlic",
+      "cumin",
+      "green chili"
+    ],
+    "instructions": [
+      "Blanch 400 g spinach for 1 minute, drain and blend with chili and a splash of water.",
+      "Toast cumin and garlic in oil. Stir in spinach and simmer 4 minutes.",
+      "Add 220 g paneer cubes and warm gently until soft. Season before serving."
+    ],
+    "image": "palak-paneer.webp",
+    "amounts": {
+      "spinach": "400 g spinach",
+      "paneer": "220 g paneer"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "½ tsp cumin",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "spinach",
+      "paneer"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Spinach paneer curry",
+      "পালং পনির",
+      "Palak Panir"
+    ]
+  },
+  {
+    "name": "Paneer Bhurji",
+    "cuisine": "Indian",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "paneer",
+      "onion",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "turmeric",
+      "cumin"
+    ],
+    "instructions": [
+      "Soften ½ diced onion with spices in oil.",
+      "Add 1 chopped tomato and cook until the juices concentrate.",
+      "Crumble 200 g paneer into the skillet. Fold gently for 3 minutes and serve moist."
+    ],
+    "image": "paneer-bhurji.webp",
+    "amounts": {
+      "paneer": "200 g paneer",
+      "onion": "½ onion",
+      "tomato": "1 tomato"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "½ tsp cumin"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "paneer"
+    ],
+    "secondary": [
+      "onion",
+      "tomato"
+    ],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Scrambled paneer",
+      "পনির ভুর্জি",
+      "Paneer Bhurjee"
+    ]
+  },
+  {
+    "name": "Jeera Rice",
+    "cuisine": "Indian",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "rice"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "cumin",
+      "bay leaf"
+    ],
+    "instructions": [
+      "Rinse 1 cup basmati rice until clear and drain.",
+      "Fry 2 tsp cumin and a bay leaf in oil. Toast rice in the fragrant oil for 1 minute.",
+      "Add 1½ cups salted water. Bring to a boil, cover on low for 15 minutes and rest for 5."
+    ],
+    "image": "jeera-rice.webp",
+    "amounts": {
+      "rice": "1 cup basmati rice"
+    },
+    "seasoning": [
+      "2 tsp cumin seeds",
+      "1 bay leaf"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "rice"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Cumin rice",
+      "জিরা রাইস",
+      "Zeera Rice"
+    ]
+  },
+  {
+    "name": "Lemon Rice",
+    "cuisine": "Indian",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "rice",
+      "lemon",
+      "peanut"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "mustard seeds",
+      "turmeric",
+      "curry leaves"
+    ],
+    "instructions": [
+      "Toast ¼ cup peanuts in oil and lift out.",
+      "Pop mustard seeds under a lid. Add curry leaves, turmeric and 2 cups cooked rice.",
+      "Stir until steaming hot. Remove from heat and toss with peanuts and the juice of 1 lemon.",
+      "If using leftover rice, reheat it to 74°C throughout."
+    ],
+    "image": "lemon-rice.webp",
+    "amounts": {
+      "rice": "2 cups cooked rice",
+      "lemon": "1 lemon",
+      "peanut": "¼ cup peanuts"
+    },
+    "seasoning": [
+      "½ tsp mustard seeds",
+      "¼ tsp ground turmeric",
+      "6 curry leaves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "rice_state": "cooked",
+    "primary": [
+      "rice",
+      "lemon"
+    ],
+    "secondary": [
+      "peanut"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Indian lemon rice",
+      "লেবু ভাত",
+      "Chitranna"
+    ]
+  },
+  {
+    "name": "Peas Pulao",
+    "cuisine": "Indian",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "rice",
+      "peas"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "cardamom",
+      "cumin",
+      "clove"
+    ],
+    "instructions": [
+      "Warm the cumin, cloves and 2 lightly ground cardamom pods in 1 tbsp oil for 30 seconds.",
+      "Add 1 cup rinsed basmati and ¾ cup peas. Stir until grains glisten.",
+      "Pour in 1½ cups salted water. Cover and simmer 16 minutes, then rest 7 minutes off heat."
+    ],
+    "image": "peas-pulao.webp",
+    "amounts": {
+      "rice": "1 cup basmati rice",
+      "peas": "¾ cup peas"
+    },
+    "seasoning": [
+      "2 cardamom pods",
+      "½ tsp cumin",
+      "2 whole cloves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "rice",
+      "peas"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Green pea pilaf",
+      "মটর পোলাও",
+      "Matar Pulao"
+    ]
+  },
+  {
+    "name": "Besan Chilla",
+    "cuisine": "Indian",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chickpea flour",
+      "onion"
+    ],
+    "optional": [
+      "tomato"
+    ],
+    "spices": [
+      "cumin",
+      "chili powder"
+    ],
+    "instructions": [
+      "Whisk 1 cup chickpea flour with ¾ cup water, salt and spices.",
+      "Mix in ½ finely chopped onion. Rest for 5 minutes.",
+      "Spread four thin pancakes, one at a time, on a lightly oiled griddle over medium heat. Cook for 2–3 minutes per side until golden with no wet batter inside."
+    ],
+    "image": "besan-chilla.webp",
+    "amounts": {
+      "chickpea flour": "1 cup chickpea flour",
+      "onion": "½ onion"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "chickpea flour"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Breakfast",
+      "Snacks"
+    ],
+    "aliases": [
+      "Chickpea flour pancakes",
+      "বেসনের চিলা",
+      "Besan Cheela"
+    ]
+  },
+  {
+    "name": "Poha",
+    "cuisine": "Indian",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "flattened rice",
+      "onion",
+      "peanut"
+    ],
+    "optional": [
+      "lemon"
+    ],
+    "spices": [
+      "mustard seeds",
+      "turmeric"
+    ],
+    "instructions": [
+      "Rinse 2 cups thick flattened rice and drain until pliable.",
+      "Toast ¼ cup peanuts in oil. Add mustard seeds, 1 chopped onion and turmeric.",
+      "When onion softens, fold in rice. Salt and steam covered for 4 minutes."
+    ],
+    "image": "poha.webp",
+    "amounts": {
+      "flattened rice": "2 cups thick flattened rice",
+      "onion": "1 onion",
+      "peanut": "¼ cup peanuts"
+    },
+    "seasoning": [
+      "½ tsp mustard seeds",
+      "¼ tsp ground turmeric"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "flattened rice"
+    ],
+    "secondary": [
+      "onion",
+      "peanut"
+    ],
+    "meals": [
+      "Breakfast",
+      "Snacks"
+    ],
+    "aliases": [
+      "Spiced flattened rice",
+      "চিড়ার পোলাও",
+      "Kanda Poha"
+    ]
+  },
+  {
+    "name": "Rava Upma",
+    "cuisine": "Indian",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "semolina",
+      "onion"
+    ],
+    "optional": [
+      "cashew",
+      "carrot"
+    ],
+    "spices": [
+      "mustard seeds",
+      "curry leaves"
+    ],
+    "instructions": [
+      "Dry-roast ¾ cup semolina for 4 minutes and set aside.",
+      "Heat oil and pop the mustard seeds under a lid. Add curry leaves and 1 diced onion. Soften for 5 minutes, then add 2 cups salted water and bring to a boil.",
+      "Sprinkle in semolina, stirring continuously. Cover on low for 5 minutes and fluff."
+    ],
+    "image": "rava-upma.webp",
+    "amounts": {
+      "semolina": "¾ cup semolina",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "½ tsp mustard seeds",
+      "6 curry leaves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "semolina"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Breakfast"
+    ],
+    "aliases": [
+      "Savory semolina upma",
+      "সুজির উপমা",
+      "Sooji Upma"
+    ]
+  },
+  {
+    "name": "Cucumber Raita",
+    "cuisine": "Indian",
+    "minutes": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "cucumber",
+      "yogurt"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "roasted cumin"
+    ],
+    "instructions": [
+      "Grate 1 cucumber and squeeze out excess water.",
+      "Whisk 1 cup plain yogurt with salt and half the cumin.",
+      "Fold in cucumber and dust with remaining cumin. Serve cool."
+    ],
+    "image": "cucumber-raita.webp",
+    "amounts": {
+      "cucumber": "1 cucumber",
+      "yogurt": "1 cup plain yogurt"
+    },
+    "seasoning": [
+      "½ tsp roasted cumin"
+    ],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "cucumber",
+      "yogurt"
+    ],
+    "secondary": [],
+    "meals": [
+      "Snacks",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Cucumber yogurt dip",
+      "শসার রায়তা",
+      "Kheera Raita"
+    ]
+  },
+  {
+    "name": "Vegetable Pakora",
+    "cuisine": "Indian",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chickpea flour",
+      "cabbage",
+      "carrot"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "cumin",
+      "chili powder"
+    ],
+    "instructions": [
+      "Shred ¼ cabbage and grate 1 carrot. Salt and rest 5 minutes.",
+      "Toss with spices and ¾ cup chickpea flour, adding just enough water to bind.",
+      "Shallow-fry small, loose clusters over medium heat in batches for 3–4 minutes per side until crunchy and cooked in the middle."
+    ],
+    "image": "vegetable-pakora.webp",
+    "amounts": {
+      "chickpea flour": "¾ cup chickpea flour",
+      "cabbage": "¼ small cabbage",
+      "carrot": "1 carrot"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "oil for frying",
+      "salt to taste"
+    ],
+    "primary": [
+      "chickpea flour",
+      "cabbage",
+      "carrot"
+    ],
+    "secondary": [],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Vegetable fritters",
+      "সবজি পাকোড়া",
+      "Veg Pakoda"
+    ]
+  },
+  {
+    "name": "Chicken Tikka",
+    "cuisine": "Indian",
+    "minutes": 45,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "yogurt",
+      "lemon"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "paprika",
+      "garlic",
+      "garam masala"
+    ],
+    "instructions": [
+      "Mix ½ cup yogurt with spices, salt and juice of ½ lemon.",
+      "Coat 350 g chicken breast cubes and chill for 15 minutes. Heat oven to 220°C.",
+      "Spread on a lined tray and roast for 15–20 minutes, turning once, until cooked and charred at the edges.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "chicken-tikka.webp",
+    "amounts": {
+      "chicken": "350 g boneless chicken",
+      "yogurt": "½ cup plain yogurt",
+      "lemon": "½ lemon"
+    },
+    "seasoning": [
+      "1 tsp paprika",
+      "2 garlic cloves",
+      "1 tsp garam masala"
+    ],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "chicken"
+    ],
+    "secondary": [
+      "yogurt",
+      "lemon"
+    ],
+    "meals": [
+      "Main Meal",
+      "Snacks"
+    ],
+    "aliases": [
+      "Spiced grilled chicken tikka",
+      "চিকেন টিক্কা",
+      "Murgh Tikka"
+    ]
+  },
+  {
+    "name": "Rajma Masala",
+    "cuisine": "Indian",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "kidney bean",
+      "onion",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "ginger",
+      "cumin",
+      "garam masala"
+    ],
+    "instructions": [
+      "Soften 1 diced onion in oil and stir in spices.",
+      "Add 2 puréed tomatoes and cook until dark red. Stir in 2 cups drained canned kidney beans.",
+      "Add 1 cup water. Simmer 15 minutes, mashing a spoonful of beans for a silky gravy."
+    ],
+    "image": "rajma-masala.webp",
+    "amounts": {
+      "kidney bean": "2 cups canned kidney beans",
+      "onion": "1 onion",
+      "tomato": "2 tomatoes"
+    },
+    "seasoning": [
+      "1 tsp grated ginger",
+      "½ tsp cumin",
+      "1 tsp garam masala"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "kidney bean"
+    ],
+    "secondary": [
+      "onion",
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Kidney bean curry",
+      "রাজমা মসলা",
+      "Rajma Curry"
+    ]
+  },
+  {
+    "name": "Baingan Fry",
+    "cuisine": "Indian",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "eggplant",
+      "rice flour"
+    ],
+    "optional": [
+      "lime"
+    ],
+    "spices": [
+      "turmeric",
+      "chili powder"
+    ],
+    "instructions": [
+      "Slice 1 large eggplant into 1 cm rounds and salt lightly.",
+      "Mix ¼ cup rice flour with spices and press onto damp slices.",
+      "Pan-fry in a thin layer of oil for 4–5 minutes each side until soft inside."
+    ],
+    "image": "baingan-fry.webp",
+    "amounts": {
+      "eggplant": "1 large eggplant",
+      "rice flour": "¼ cup rice flour"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "eggplant"
+    ],
+    "secondary": [
+      "rice flour"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Indian fried eggplant",
+      "বেগুন ভাজা",
+      "Begun Bhaja"
+    ]
+  },
+  {
+    "name": "Carrot Halwa",
+    "cuisine": "Indian",
+    "minutes": 50,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "carrot",
+      "milk"
+    ],
+    "optional": [
+      "pistachio"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Grate 4 carrots and stir over medium heat for 5 minutes.",
+      "Add 2 cups milk and cardamom. Simmer uncovered in a wide pan for 25–35 minutes, stirring often, until almost dry.",
+      "Add 3 tbsp sugar and stir until glossy and thick."
+    ],
+    "image": "carrot-halwa.webp",
+    "amounts": {
+      "carrot": "4 medium carrots",
+      "milk": "2 cups milk"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "3 tbsp sugar"
+    ],
+    "primary": [
+      "carrot"
+    ],
+    "secondary": [
+      "milk"
+    ],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Carrot pudding",
+      "গাজরের হালুয়া",
+      "Gajar Ka Halwa"
+    ]
+  },
+  {
+    "name": "Mango Lassi",
+    "cuisine": "Indian",
+    "minutes": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "mango",
+      "yogurt"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Peel and cube 1 large ripe mango, discarding the pit.",
+      "Blend with 1 cup yogurt, cardamom and ½ cup cold water until smooth.",
+      "Taste, sweeten if needed and divide between chilled glasses."
+    ],
+    "image": "mango-lassi.webp",
+    "amounts": {
+      "mango": "1 ripe mango",
+      "yogurt": "1 cup plain yogurt"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "sugar to taste"
+    ],
+    "primary": [
+      "mango"
+    ],
+    "secondary": [
+      "yogurt"
+    ],
+    "meals": [
+      "Dessert",
+      "Snacks"
+    ],
+    "aliases": [
+      "Mango yogurt drink",
+      "আমের লাসসি",
+      "Aam Lassi"
+    ]
+  },
+  {
+    "name": "Sooji Halwa",
+    "cuisine": "Indian",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "semolina",
+      "butter"
+    ],
+    "optional": [
+      "raisin"
+    ],
+    "spices": [
+      "cardamom"
+    ],
+    "instructions": [
+      "Heat 1½ cups water with ⅓ cup sugar and cardamom until dissolved.",
+      "Toast ½ cup semolina in 3 tbsp butter over low heat until fragrant.",
+      "Slowly whisk in hot syrup away from the burner. Return to low heat and stir until fluffy."
+    ],
+    "image": "sooji-halwa.webp",
+    "amounts": {
+      "semolina": "½ cup semolina",
+      "butter": "3 tbsp butter"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom"
+    ],
+    "pantry": [
+      "⅓ cup sugar"
+    ],
+    "primary": [
+      "semolina"
+    ],
+    "secondary": [
+      "butter"
+    ],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Semolina pudding",
+      "সুজির হালুয়া",
+      "Suji Halwa"
+    ]
+  },
+  {
+    "name": "Aloo Paratha",
+    "cuisine": "Indian",
+    "minutes": 60,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "potato",
+      "flour"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "cumin",
+      "chili powder"
+    ],
+    "instructions": [
+      "Boil 2 peeled, diced potatoes for 15 minutes or until tender. Drain, mash with spices and salt, and let the filling cool.",
+      "Knead 1 cup wheat flour with about ⅓ cup water. Divide into 4 discs.",
+      "Seal filling inside each disc, roll gently and griddle in a little oil until cooked and speckled brown."
+    ],
+    "image": "aloo-paratha.webp",
+    "amounts": {
+      "potato": "2 potatoes",
+      "flour": "1 cup wheat flour"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "potato"
+    ],
+    "secondary": [
+      "flour"
+    ],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Potato stuffed paratha",
+      "আলু পরোটা",
+      "Alu Paratha"
+    ]
+  },
+  {
+    "name": "Masala Omelette",
+    "cuisine": "Indian",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "egg",
+      "onion",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "turmeric",
+      "green chili"
+    ],
+    "instructions": [
+      "Dice ½ onion and 1 seeded tomato. Soften in an oiled skillet.",
+      "Beat 4 eggs with spices and salt. Pour over the vegetables.",
+      "Lift edges to let liquid run underneath. Fold and cook covered until fully set.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "masala-omelette.webp",
+    "amounts": {
+      "egg": "4 eggs",
+      "onion": "½ onion",
+      "tomato": "1 tomato"
+    },
+    "seasoning": [
+      "¼ tsp ground turmeric",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "egg"
+    ],
+    "secondary": [
+      "onion",
+      "tomato"
+    ],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Indian spiced omelet",
+      "মসলা অমলেট",
+      "Masala Omelet"
+    ]
+  },
+  {
+    "name": "Chicken Karahi",
+    "cuisine": "Pakistani",
+    "minutes": 40,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "ginger",
+      "garlic",
+      "black pepper",
+      "green chili"
+    ],
+    "instructions": [
+      "Brown 400 g boneless chicken chunks in 2 tbsp oil in a wok.",
+      "Add garlic and 4 quartered tomatoes. Cover for 10 minutes, then crush softened tomatoes.",
+      "Stir-fry uncovered for 8–12 minutes until the sauce clings and chicken is cooked. Finish with pepper, minced chili and grated ginger.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "chicken-karahi.webp",
+    "amounts": {
+      "chicken": "400 g boneless chicken",
+      "tomato": "4 tomatoes"
+    },
+    "seasoning": [
+      "1 tbsp grated ginger",
+      "2 garlic cloves",
+      "¼ tsp black pepper",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "chicken"
+    ],
+    "secondary": [
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Pakistani chicken karahi",
+      "চিকেন কড়াই",
+      "Chicken Kadai"
+    ]
+  },
+  {
+    "name": "Aloo Keema",
+    "cuisine": "Pakistani",
+    "minutes": 40,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "ground beef",
+      "potato",
+      "onion"
+    ],
+    "optional": [
+      "peas"
+    ],
+    "spices": [
+      "garlic",
+      "cumin",
+      "chili powder"
+    ],
+    "instructions": [
+      "Brown 1 chopped onion with garlic and cumin in oil.",
+      "Break up 300 g ground beef in the pan. Fry until browned and add chili.",
+      "Add 2 diced potatoes and ¾ cup water. Cover and simmer for 15–20 minutes until the potatoes are tender and beef is cooked through.",
+      "Check the ground beef reaches 71°C before serving."
+    ],
+    "image": "aloo-keema.webp",
+    "amounts": {
+      "ground beef": "300 g ground beef",
+      "potato": "2 potatoes",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "½ tsp cumin",
+      "¼ tsp chili powder"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "ground beef",
+      "potato"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Minced beef and potato curry",
+      "আলু কিমা",
+      "Keema Aloo"
+    ]
+  },
+  {
+    "name": "Chicken Yakhni Pulao",
+    "cuisine": "Pakistani",
+    "minutes": 70,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "rice",
+      "onion"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "fennel",
+      "clove",
+      "black pepper"
+    ],
+    "instructions": [
+      "Simmer 400 g bone-in chicken in 3 cups salted water with the spices for about 25 minutes until the center reaches 74°C. Strain and reserve the broth and chicken separately.",
+      "Brown 1 sliced onion in oil and add drained chicken and 1 cup rinsed basmati.",
+      "Pour in 1½ cups broth. Cover on low for 18 minutes until absorbed, then rest for 8 minutes.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "chicken-yakhni-pulao.webp",
+    "amounts": {
+      "chicken": "400 g bone-in chicken",
+      "rice": "1 cup basmati rice",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "½ tsp fennel seeds",
+      "2 whole cloves",
+      "¼ tsp black pepper"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "chicken",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Chicken stock pilaf",
+      "চিকেন ইয়াখনি পোলাও",
+      "Chicken Yakhni Pilau"
+    ]
+  },
+  {
+    "name": "Anda Chana",
+    "cuisine": "Pakistani",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "egg",
+      "chickpea",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "cumin",
+      "ginger",
+      "turmeric"
+    ],
+    "instructions": [
+      "Hard-boil 2 eggs for 10–12 minutes until the yolks are firm. Cool in cold water, peel and halve.",
+      "Soften 2 diced tomatoes with spices in oil. Add 1½ cups cooked chickpeas and ½ cup water.",
+      "Mash a quarter of the chickpeas and simmer until creamy. Nestle eggs on top to warm."
+    ],
+    "image": "anda-chana.webp",
+    "amounts": {
+      "egg": "2 eggs",
+      "chickpea": "1½ cups cooked chickpeas",
+      "tomato": "2 tomatoes"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "1 tsp grated ginger",
+      "¼ tsp ground turmeric"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "egg",
+      "chickpea"
+    ],
+    "secondary": [
+      "tomato"
+    ],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Egg chickpea curry",
+      "ডিম ছোলা",
+      "Anda Chole"
+    ]
+  },
+  {
+    "name": "Kachumber",
+    "cuisine": "Pakistani",
+    "minutes": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "cucumber",
+      "tomato",
+      "onion"
+    ],
+    "optional": [
+      "lemon"
+    ],
+    "spices": [
+      "black pepper"
+    ],
+    "instructions": [
+      "Seed 1 cucumber and 2 tomatoes. Cut into small even cubes.",
+      "Finely chop ½ red onion, rinse under cold water and drain.",
+      "Toss together with pepper, salt and 1 tsp vinegar just before serving."
+    ],
+    "image": "kachumber.webp",
+    "amounts": {
+      "cucumber": "1 cucumber",
+      "tomato": "2 tomatoes",
+      "onion": "½ red onion"
+    },
+    "seasoning": [
+      "¼ tsp black pepper"
+    ],
+    "pantry": [
+      "salt to taste",
+      "1 tsp vinegar"
+    ],
+    "primary": [
+      "cucumber",
+      "tomato"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Snacks",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Cucumber tomato onion salad",
+      "কাচুম্বার সালাদ",
+      "Kachumber Salad"
+    ]
+  },
+  {
+    "name": "Chicken Chapli Kebabs",
+    "cuisine": "Pakistani",
+    "minutes": 35,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "ground chicken",
+      "tomato",
+      "onion",
+      "chickpea flour"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "coriander seeds",
+      "cumin",
+      "chili flakes"
+    ],
+    "instructions": [
+      "Finely dice 1 seeded tomato and squeeze moisture from ½ grated onion.",
+      "Mix with 350 g ground chicken, 3 tbsp chickpea flour, crushed spices and salt.",
+      "Shape 6 thin patties. Shallow-fry in batches over medium heat for about 4 minutes per side until browned and cooked through.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "chicken-chapli-kebabs.webp",
+    "amounts": {
+      "ground chicken": "350 g ground chicken",
+      "tomato": "1 tomato",
+      "onion": "½ onion",
+      "chickpea flour": "3 tbsp chickpea flour"
+    },
+    "seasoning": [
+      "1 tsp coriander seeds",
+      "½ tsp cumin",
+      "¼ tsp chili flakes"
+    ],
+    "pantry": [
+      "oil for frying",
+      "salt to taste"
+    ],
+    "primary": [
+      "ground chicken"
+    ],
+    "secondary": [
+      "tomato",
+      "onion",
+      "chickpea flour"
+    ],
+    "meals": [
+      "Snacks",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Chicken mince patties",
+      "চিকেন চাপলি কাবাব",
+      "Chicken Chapli Kabab"
+    ]
+  },
+  {
+    "name": "Lauki Raita",
+    "cuisine": "Pakistani",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "bottle gourd",
+      "yogurt"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "cumin"
+    ],
+    "instructions": [
+      "Grate 250 g peeled bottle gourd. Simmer in water for 8 minutes until tender.",
+      "Drain, cool and squeeze gently. Whisk 1 cup yogurt with salt.",
+      "Fold together and top with toasted crushed cumin."
+    ],
+    "image": "lauki-raita.webp",
+    "amounts": {
+      "bottle gourd": "250 g bottle gourd",
+      "yogurt": "1 cup yogurt"
+    },
+    "seasoning": [
+      "½ tsp cumin"
+    ],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "bottle gourd",
+      "yogurt"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bottle gourd raita",
+      "লাউয়ের রায়তা",
+      "Lauki Ka Raita"
+    ]
+  },
+  {
+    "name": "Zarda",
+    "cuisine": "Pakistani",
+    "minutes": 45,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "rice",
+      "butter",
+      "raisin"
+    ],
+    "optional": [
+      "almond"
+    ],
+    "spices": [
+      "cardamom",
+      "saffron"
+    ],
+    "instructions": [
+      "Boil ¾ cup rinsed basmati in plenty of water for 6–8 minutes until almost tender. Drain. Steep the saffron in 3 tbsp hot water.",
+      "Melt 2 tbsp butter with cardamom, ¼ cup raisins, ⅓ cup sugar and the saffron water.",
+      "Fold in rice and steam covered on very low heat for 12 minutes until syrup absorbs."
+    ],
+    "image": "zarda.webp",
+    "amounts": {
+      "rice": "¾ cup basmati rice",
+      "butter": "2 tbsp butter",
+      "raisin": "¼ cup raisins"
+    },
+    "seasoning": [
+      "¼ tsp ground cardamom",
+      "1 pinch of saffron"
+    ],
+    "pantry": [
+      "⅓ cup sugar"
+    ],
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "rice",
+      "raisin"
+    ],
+    "secondary": [
+      "butter"
+    ],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Sweet saffron rice",
+      "জর্দা পোলাও",
+      "Zarda Rice"
+    ]
+  },
+  {
+    "name": "Savoury Dalia",
+    "cuisine": "Pakistani",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "cracked wheat",
+      "carrot",
+      "peas"
+    ],
+    "optional": [
+      "onion"
+    ],
+    "spices": [
+      "cumin",
+      "black pepper"
+    ],
+    "instructions": [
+      "Toast ¾ cup medium cracked wheat with cumin in 1 tsp oil over medium heat for 3 minutes.",
+      "Add 1 diced carrot, ½ cup peas and 2½ cups salted water.",
+      "Simmer covered for 20 minutes until spoon-soft. Grind pepper over the bowls."
+    ],
+    "image": "savoury-dalia.webp",
+    "amounts": {
+      "cracked wheat": "¾ cup cracked wheat",
+      "carrot": "1 carrot",
+      "peas": "½ cup peas"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp black pepper"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "cracked wheat"
+    ],
+    "secondary": [
+      "carrot",
+      "peas"
+    ],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Savory cracked wheat porridge",
+      "সবজি দালিয়া",
+      "Vegetable Daliya"
+    ]
+  },
+  {
+    "name": "Aloo Gosht",
+    "cuisine": "Pakistani",
+    "minutes": 120,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "beef",
+      "potato",
+      "tomato"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "ginger",
+      "garlic",
+      "coriander"
+    ],
+    "instructions": [
+      "Sear 350 g beef cubes in oil with garlic and ginger.",
+      "Add 2 chopped tomatoes, ground coriander and 2 cups water. Cover and simmer gently for 60–75 minutes, until the beef starts to soften.",
+      "Add 2 quartered potatoes and simmer until both beef and potatoes are tender, about 25 minutes."
+    ],
+    "image": "aloo-gosht.webp",
+    "amounts": {
+      "beef": "350 g stewing beef",
+      "potato": "2 potatoes",
+      "tomato": "2 tomatoes"
+    },
+    "seasoning": [
+      "1 tsp grated ginger",
+      "2 garlic cloves",
+      "1 tsp ground coriander"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "beef",
+      "potato"
+    ],
+    "secondary": [
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Beef and potato curry",
+      "গরুর মাংস আলু দিয়ে",
+      "Beef Aloo Gosht"
+    ]
+  },
+  {
+    "name": "Shakshuka",
+    "cuisine": "Middle Eastern",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "egg",
+      "tomato",
+      "bell pepper"
+    ],
+    "optional": [
+      "feta"
+    ],
+    "spices": [
+      "paprika",
+      "cumin",
+      "garlic"
+    ],
+    "instructions": [
+      "Soften 1 diced bell pepper in oil with garlic and spices.",
+      "Add 4 chopped tomatoes and salt. Simmer 10 minutes until thick.",
+      "Make 4 wells, crack an egg into each and cover over low heat for 7–10 minutes until whites and yolks are firm.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "shakshuka.webp",
+    "amounts": {
+      "egg": "4 eggs",
+      "tomato": "4 tomatoes",
+      "bell pepper": "1 bell pepper"
+    },
+    "seasoning": [
+      "1 tsp paprika",
+      "½ tsp cumin",
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "egg",
+      "tomato"
+    ],
+    "secondary": [
+      "bell pepper"
+    ],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Eggs in tomato sauce",
+      "শাকশুকা",
+      "Shakshouka"
+    ]
+  },
+  {
+    "name": "Hummus",
+    "cuisine": "Middle Eastern",
+    "minutes": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chickpea",
+      "tahini",
+      "lemon"
+    ],
+    "optional": [
+      "parsley"
+    ],
+    "spices": [
+      "garlic",
+      "cumin"
+    ],
+    "instructions": [
+      "Whisk 3 tbsp tahini with the juice of 1 lemon and 2 tbsp ice water.",
+      "Blend with 1½ cups cooked chickpeas, garlic, cumin and salt until smooth.",
+      "Loosen with cold water as needed. Spread on a plate and drizzle with oil."
+    ],
+    "image": "hummus.webp",
+    "amounts": {
+      "chickpea": "1½ cups cooked chickpeas",
+      "tahini": "3 tbsp tahini",
+      "lemon": "1 lemon"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "½ tsp cumin"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "chickpea"
+    ],
+    "secondary": [
+      "tahini",
+      "lemon"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Chickpea tahini dip",
+      "হুমুস",
+      "Hummus Bi Tahini"
+    ]
+  },
+  {
+    "name": "Mujadara",
+    "cuisine": "Middle Eastern",
+    "minutes": 60,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "lentil",
+      "rice",
+      "onion"
+    ],
+    "optional": [
+      "yogurt"
+    ],
+    "spices": [
+      "cumin"
+    ],
+    "instructions": [
+      "Simmer ½ cup brown lentils in water for 15 minutes and drain.",
+      "Meanwhile, caramelize 2 thinly sliced onions in 2 tbsp oil over medium-low heat for 25–30 minutes, stirring often. Set half aside.",
+      "Add lentils, ½ cup rice, cumin and 1¼ cups water to pan. Cover and simmer until tender, about 20 minutes. Top with reserved onions."
+    ],
+    "image": "mujadara.webp",
+    "amounts": {
+      "lentil": "½ cup whole brown lentils",
+      "rice": "½ cup rice",
+      "onion": "2 onions"
+    },
+    "seasoning": [
+      "½ tsp cumin"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "lentil": "brown lentil"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "lentil",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Lentils and rice with caramelized onions",
+      "মুজাদারা",
+      "Mujaddara"
+    ]
+  },
+  {
+    "name": "Fattoush",
+    "cuisine": "Middle Eastern",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "pita",
+      "cucumber",
+      "tomato",
+      "lemon"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "sumac"
+    ],
+    "instructions": [
+      "Heat the oven to 190°C. Tear 2 pitas into shards, toss with 1 tsp oil and bake for 6–8 minutes until crisp.",
+      "Chop 1 cucumber and 3 tomatoes. Whisk juice of 1 lemon with sumac, salt and 2 tbsp oil.",
+      "Dress vegetables and fold in warm pita just before serving."
+    ],
+    "image": "fattoush.webp",
+    "amounts": {
+      "pita": "2 pitas",
+      "cucumber": "1 cucumber",
+      "tomato": "3 tomatoes",
+      "lemon": "1 lemon"
+    },
+    "seasoning": [
+      "1 tsp sumac"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "pita",
+      "cucumber",
+      "tomato"
+    ],
+    "secondary": [
+      "lemon"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Toasted pita salad",
+      "ফাত্তুশ সালাদ",
+      "Fattoush Salad"
+    ]
+  },
+  {
+    "name": "Baba Ganoush",
+    "cuisine": "Middle Eastern",
+    "minutes": 50,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "eggplant",
+      "tahini",
+      "lemon"
+    ],
+    "optional": [
+      "parsley"
+    ],
+    "spices": [
+      "garlic"
+    ],
+    "instructions": [
+      "Halve 2 eggplants and roast cut side down at 220°C for 30 minutes until collapsed.",
+      "Scoop the flesh into a sieve and drain.",
+      "Mash with 2 tbsp tahini, garlic, salt and juice of ½ lemon. Finish with oil."
+    ],
+    "image": "baba-ganoush.webp",
+    "amounts": {
+      "eggplant": "2 eggplants",
+      "tahini": "2 tbsp tahini",
+      "lemon": "½ lemon"
+    },
+    "seasoning": [
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "eggplant"
+    ],
+    "secondary": [
+      "tahini",
+      "lemon"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Smoky eggplant dip",
+      "বাবা গনুশ",
+      "Baba Ghanoush"
+    ]
+  },
+  {
+    "name": "Chicken Shawarma Wraps",
+    "cuisine": "Middle Eastern",
+    "minutes": 40,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "pita",
+      "yogurt"
+    ],
+    "optional": [
+      "cucumber"
+    ],
+    "spices": [
+      "cumin",
+      "paprika",
+      "garlic"
+    ],
+    "instructions": [
+      "Mix 350 g thin chicken strips with spices and ¼ cup yogurt. Chill 15 minutes.",
+      "Discard the used marinade. Sear strips in batches in a lightly oiled pan for 5–8 minutes, turning until browned and cooked through.",
+      "Warm 2 pitas, spread with 2 tbsp fresh plain yogurt and roll around the chicken.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "chicken-shawarma-wraps.webp",
+    "amounts": {
+      "chicken": "350 g chicken strips",
+      "pita": "2 pitas",
+      "yogurt": "¼ cup plus 2 tbsp plain yogurt"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "1 tsp paprika",
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "chicken"
+    ],
+    "secondary": [
+      "pita",
+      "yogurt"
+    ],
+    "meals": [
+      "Main Meal",
+      "Snacks"
+    ],
+    "aliases": [
+      "Chicken shawarma",
+      "চিকেন শাওয়ারমা",
+      "Chicken Shawerma"
+    ]
+  },
+  {
+    "name": "Red Lentil Soup",
+    "cuisine": "Middle Eastern",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "lentil",
+      "carrot",
+      "lemon"
+    ],
+    "optional": [
+      "parsley"
+    ],
+    "spices": [
+      "cumin",
+      "turmeric"
+    ],
+    "instructions": [
+      "Grate 1 carrot and soften in oil with spices.",
+      "Add ¾ cup red lentils and 3½ cups water. Simmer 20 minutes until soft.",
+      "Blend with a stick blender until smooth. Season with salt and juice of ½ lemon."
+    ],
+    "image": "red-lentil-soup.webp",
+    "amounts": {
+      "lentil": "¾ cup red lentils",
+      "carrot": "1 carrot",
+      "lemon": "½ lemon"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "¼ tsp ground turmeric"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "lentil": "red lentil"
+    },
+    "primary": [
+      "lentil"
+    ],
+    "secondary": [
+      "carrot",
+      "lemon"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Middle Eastern lentil soup",
+      "মসুর ডালের স্যুপ",
+      "Shorbat Adas"
+    ]
+  },
+  {
+    "name": "Egg Fried Rice",
+    "cuisine": "Chinese",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "rice",
+      "egg"
+    ],
+    "optional": [
+      "peas"
+    ],
+    "spices": [
+      "white pepper"
+    ],
+    "instructions": [
+      "Break up 2 cups cooked rice. Beat 3 eggs with salt.",
+      "Scramble eggs in hot oil until set and transfer to a bowl.",
+      "Stir-fry rice over high heat for 3–4 minutes until hot throughout. Return eggs and toss with pepper and 1 tsp soy sauce.",
+      "Check that the center reaches 71°C before serving.",
+      "If using leftover rice, reheat it to 74°C throughout."
+    ],
+    "image": "egg-fried-rice.webp",
+    "amounts": {
+      "rice": "2 cups cooked rice",
+      "egg": "3 eggs"
+    },
+    "seasoning": [
+      "⅛ tsp white pepper"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste",
+      "1 tsp soy sauce"
+    ],
+    "rice_state": "cooked",
+    "primary": [
+      "egg",
+      "rice"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Chinese egg fried rice",
+      "এগ ফ্রাইড রাইস",
+      "Egg Fried Rice Recipe"
+    ]
+  },
+  {
+    "name": "Tomato and Egg Stir-Fry",
+    "cuisine": "Chinese",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "tomato",
+      "egg"
+    ],
+    "optional": [
+      "scallion"
+    ],
+    "spices": [
+      "white pepper"
+    ],
+    "instructions": [
+      "Scramble 4 beaten eggs in oil until just set. Set aside.",
+      "Cook 3 wedged tomatoes in the same pan with salt and a pinch of sugar until saucy.",
+      "Fold eggs back in with pepper and cook until firm.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "tomato-and-egg-stir-fry.webp",
+    "amounts": {
+      "tomato": "3 tomatoes",
+      "egg": "4 eggs"
+    },
+    "seasoning": [
+      "⅛ tsp white pepper"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste",
+      "pinch of sugar"
+    ],
+    "primary": [
+      "egg"
+    ],
+    "secondary": [
+      "tomato"
+    ],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Chinese tomato eggs",
+      "টমেটো ডিম ভাজি",
+      "Tomato Egg Stir Fry"
+    ]
+  },
+  {
+    "name": "Garlic Bok Choy",
+    "cuisine": "Chinese",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "bok choy"
+    ],
+    "optional": [
+      "sesame"
+    ],
+    "spices": [
+      "garlic"
+    ],
+    "instructions": [
+      "Separate the leaves of 400 g bok choy, rinse well and cut the thick stems away from the leafy tops.",
+      "Sizzle sliced garlic in oil and add stems first. Toss for 2 minutes.",
+      "Add tops and a splash of water. Cover for 2 minutes and season with 1 tsp soy sauce."
+    ],
+    "image": "garlic-bok-choy.webp",
+    "amounts": {
+      "bok choy": "400 g bok choy"
+    },
+    "seasoning": [
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "cooking oil",
+      "1 tsp soy sauce"
+    ],
+    "primary": [
+      "bok choy"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Stir fried bok choy",
+      "রসুন দিয়ে বক চয়",
+      "Garlic Pak Choi"
+    ]
+  },
+  {
+    "name": "Chicken Chow Mein",
+    "cuisine": "Chinese",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "noodle",
+      "cabbage"
+    ],
+    "optional": [
+      "carrot"
+    ],
+    "spices": [
+      "garlic",
+      "ginger"
+    ],
+    "instructions": [
+      "Boil 160 g wheat noodles until just tender. Drain well.",
+      "Stir-fry 250 g thin chicken strips in oil over medium-high heat for 5–7 minutes. Stir in garlic and ginger for the final minute.",
+      "Add 2 cups shredded cabbage. When crisp-tender, toss in noodles and 1 tbsp soy sauce over high heat.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "chicken-chow-mein.webp",
+    "amounts": {
+      "chicken": "250 g chicken strips",
+      "noodle": "160 g wheat noodles",
+      "cabbage": "2 cups shredded cabbage"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "cooking oil",
+      "1 tbsp soy sauce"
+    ],
+    "varieties": {
+      "noodle": "wheat noodle"
+    },
+    "primary": [
+      "chicken",
+      "noodle"
+    ],
+    "secondary": [
+      "cabbage"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Chicken stir fried noodles",
+      "চিকেন চাউমিন",
+      "Chicken Chowmein"
+    ]
+  },
+  {
+    "name": "Corn Egg Drop Soup",
+    "cuisine": "Chinese",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "corn",
+      "egg"
+    ],
+    "optional": [
+      "scallion"
+    ],
+    "spices": [
+      "white pepper"
+    ],
+    "instructions": [
+      "Crush half of 1½ cups corn kernels. Simmer all corn with 3 cups salted water for 8 minutes.",
+      "Whisk 2 eggs and slowly drizzle into the simmering soup while stirring in circles.",
+      "Simmer until ribbons are fully set. Sprinkle with white pepper.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "corn-egg-drop-soup.webp",
+    "amounts": {
+      "corn": "1½ cups corn kernels",
+      "egg": "2 eggs"
+    },
+    "seasoning": [
+      "⅛ tsp white pepper"
+    ],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "corn",
+      "egg"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal",
+      "Snacks"
+    ],
+    "aliases": [
+      "Chinese corn and egg soup",
+      "কর্ন এগ স্যুপ",
+      "Sweet Corn Egg Soup"
+    ]
+  },
+  {
+    "name": "Crispy Sesame Tofu",
+    "cuisine": "Chinese",
+    "minutes": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "tofu",
+      "sesame"
+    ],
+    "optional": [
+      "scallion"
+    ],
+    "spices": [
+      "ginger"
+    ],
+    "instructions": [
+      "Pat 300 g firm tofu dry and cut into 2 cm cubes. Pan-fry in oil over medium-high heat, turning for 10–12 minutes until browned on all sides.",
+      "Mix 1 tbsp soy sauce with ginger, 1 tsp sugar and 2 tbsp water.",
+      "Reduce sauce around tofu to a glaze. Toss with 2 tbsp toasted sesame seeds."
+    ],
+    "image": "crispy-sesame-tofu.webp",
+    "amounts": {
+      "tofu": "300 g firm tofu",
+      "sesame": "2 tbsp sesame seeds"
+    },
+    "seasoning": [
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "cooking oil",
+      "1 tsp sugar",
+      "1 tbsp soy sauce"
+    ],
+    "primary": [
+      "tofu"
+    ],
+    "secondary": [
+      "sesame"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Sesame crusted tofu",
+      "তিল দিয়ে টোফু",
+      "Sesame Tofu"
+    ]
+  },
+  {
+    "name": "Basil Chicken",
+    "cuisine": "Thai",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "ground chicken",
+      "basil"
+    ],
+    "optional": [
+      "fried egg"
+    ],
+    "spices": [
+      "garlic",
+      "green chili"
+    ],
+    "instructions": [
+      "Pound garlic and chili into a rough paste and fry briefly in oil.",
+      "Add 350 g ground chicken. Stir-fry over medium-high heat for 6–8 minutes, breaking up clumps, until cooked through.",
+      "Add 1 tbsp soy sauce and a pinch of sugar. Wilt 1 cup basil leaves in the hot pan.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "basil-chicken.webp",
+    "amounts": {
+      "ground chicken": "350 g ground chicken",
+      "basil": "1 cup basil leaves"
+    },
+    "seasoning": [
+      "2 garlic cloves",
+      "1 green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "pinch of sugar",
+      "1 tbsp soy sauce"
+    ],
+    "primary": [
+      "ground chicken",
+      "basil"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Thai basil chicken",
+      "থাই বেসিল চিকেন",
+      "Pad Krapow Gai"
+    ]
+  },
+  {
+    "name": "Pineapple Fried Rice",
+    "cuisine": "Thai",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "rice",
+      "pineapple",
+      "cashew"
+    ],
+    "optional": [
+      "scallion"
+    ],
+    "spices": [
+      "curry powder"
+    ],
+    "instructions": [
+      "Toast ⅓ cup cashews and reserve. Pat 1 cup diced pineapple dry.",
+      "Sear pineapple in oil until golden and add curry powder.",
+      "Toss with 2 cups cooked rice and 1 tsp soy sauce over high heat for 3–4 minutes until hot throughout. Fold in the cashews.",
+      "If using leftover rice, reheat it to 74°C throughout."
+    ],
+    "image": "pineapple-fried-rice.webp",
+    "amounts": {
+      "rice": "2 cups cooked rice",
+      "pineapple": "1 cup pineapple",
+      "cashew": "⅓ cup cashews"
+    },
+    "seasoning": [
+      "1 tsp curry powder"
+    ],
+    "pantry": [
+      "cooking oil",
+      "1 tsp soy sauce"
+    ],
+    "rice_state": "cooked",
+    "primary": [
+      "rice",
+      "pineapple"
+    ],
+    "secondary": [
+      "cashew"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Thai pineapple fried rice",
+      "আনারস ফ্রাইড রাইস",
+      "Khao Pad Sapparot"
+    ]
+  },
+  {
+    "name": "Thai Green Curry",
+    "cuisine": "Thai",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "chicken",
+      "coconut milk",
+      "eggplant",
+      "green curry paste"
+    ],
+    "optional": [
+      "basil"
+    ],
+    "spices": [],
+    "instructions": [
+      "Fry 2 tbsp green curry paste in ¼ cup coconut milk until fragrant.",
+      "Add 300 g sliced chicken and 1 small cubed eggplant. Pour in another cup of coconut milk.",
+      "Simmer gently until chicken is cooked and eggplant tender, about 18 minutes.",
+      "Check the chicken reaches 74°C in the thickest part before serving."
+    ],
+    "image": "thai-green-curry.webp",
+    "amounts": {
+      "chicken": "300 g chicken slices",
+      "coconut milk": "1¼ cups coconut milk",
+      "eggplant": "1 small eggplant",
+      "green curry paste": "2 tbsp Thai green curry paste"
+    },
+    "seasoning": [],
+    "pantry": [],
+    "primary": [
+      "chicken"
+    ],
+    "secondary": [
+      "coconut milk",
+      "eggplant",
+      "green curry paste"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Thai green chicken curry",
+      "থাই গ্রিন কারি",
+      "Gaeng Keow Wan Gai"
+    ]
+  },
+  {
+    "name": "Coconut Banana Soup",
+    "cuisine": "Thai",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "banana",
+      "coconut milk"
+    ],
+    "optional": [
+      "sesame"
+    ],
+    "spices": [],
+    "instructions": [
+      "Simmer 1½ cups coconut milk with 1 tbsp sugar and a pinch of salt.",
+      "Slice 2 firm bananas into thick diagonal pieces.",
+      "Poach gently for 4 minutes until just soft. Cool slightly before serving."
+    ],
+    "image": "coconut-banana-soup.webp",
+    "amounts": {
+      "banana": "2 firm bananas",
+      "coconut milk": "1½ cups coconut milk"
+    },
+    "seasoning": [],
+    "pantry": [
+      "salt to taste",
+      "1 tbsp sugar"
+    ],
+    "primary": [
+      "banana",
+      "coconut milk"
+    ],
+    "secondary": [],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Bananas in coconut milk",
+      "নারকেল দুধে কলা",
+      "Kluai Buat Chi"
+    ]
+  },
+  {
+    "name": "Peanut Lime Noodles",
+    "cuisine": "Thai",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "noodle",
+      "peanut butter",
+      "lime"
+    ],
+    "optional": [
+      "cucumber",
+      "peanut"
+    ],
+    "spices": [
+      "chili flakes"
+    ],
+    "instructions": [
+      "Soak or boil 160 g rice noodles according to package directions. Drain.",
+      "Whisk 3 tbsp peanut butter with juice of 1 lime, 1 tbsp soy sauce, chili and 3 tbsp warm water.",
+      "Toss noodles with dressing while warm, thinning with water if needed."
+    ],
+    "image": "peanut-lime-noodles.webp",
+    "amounts": {
+      "noodle": "160 g rice noodles",
+      "peanut butter": "3 tbsp peanut butter",
+      "lime": "1 lime"
+    },
+    "seasoning": [
+      "¼ tsp chili flakes"
+    ],
+    "pantry": [
+      "1 tbsp soy sauce"
+    ],
+    "varieties": {
+      "noodle": "rice noodle"
+    },
+    "primary": [
+      "noodle",
+      "peanut butter"
+    ],
+    "secondary": [
+      "lime"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Peanut sauce noodles",
+      "পিনাট নুডলস",
+      "Thai Peanut Noodles"
+    ]
+  },
+  {
+    "name": "Spaghetti al Pomodoro",
+    "cuisine": "Italian",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "pasta",
+      "tomato"
+    ],
+    "optional": [
+      "basil"
+    ],
+    "spices": [
+      "garlic"
+    ],
+    "instructions": [
+      "Sizzle sliced garlic in olive oil. Crush in 5 ripe tomatoes and salt lightly.",
+      "Simmer for 18 minutes while boiling 180 g spaghetti in salted water until al dente.",
+      "Reserve ½ cup cooking water before draining the spaghetti. Toss pasta in the sauce, adding a spoonful of the water at a time until glossy."
+    ],
+    "image": "spaghetti-al-pomodoro.webp",
+    "amounts": {
+      "pasta": "180 g spaghetti",
+      "tomato": "5 ripe tomatoes"
+    },
+    "seasoning": [
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "olive oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "pasta",
+      "tomato"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Spaghetti with tomato sauce",
+      "টমেটো স্প্যাগেটি",
+      "Pasta al Pomodoro"
+    ]
+  },
+  {
+    "name": "Mushroom Risotto",
+    "cuisine": "Italian",
+    "minutes": 45,
+    "difficulty": "Medium",
+    "servings": 2,
+    "required": [
+      "rice",
+      "mushroom",
+      "onion"
+    ],
+    "optional": [
+      "parmesan"
+    ],
+    "spices": [
+      "black pepper"
+    ],
+    "instructions": [
+      "Brown 250 g sliced mushrooms in oil and reserve. Soften 1 diced onion in the same pan.",
+      "Heat 3 cups salted water in a separate pot. Toast ¾ cup arborio rice in the onion pan for 2 minutes. Stir in hot water a ladle at a time, letting each addition absorb.",
+      "After about 22 minutes and 3 cups liquid, fold mushrooms into the creamy tender rice. Finish with pepper."
+    ],
+    "image": "mushroom-risotto.webp",
+    "amounts": {
+      "rice": "¾ cup arborio rice",
+      "mushroom": "250 g mushrooms",
+      "onion": "1 onion"
+    },
+    "seasoning": [
+      "¼ tsp black pepper"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "varieties": {
+      "rice": "arborio rice"
+    },
+    "rice_state": "dry",
+    "primary": [
+      "rice",
+      "mushroom"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Italian mushroom risotto",
+      "মাশরুম রিসোটো",
+      "Risotto ai Funghi"
+    ]
+  },
+  {
+    "name": "Caprese Salad",
+    "cuisine": "Italian",
+    "minutes": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "tomato",
+      "mozzarella",
+      "basil"
+    ],
+    "optional": [
+      "balsamic vinegar"
+    ],
+    "spices": [
+      "black pepper"
+    ],
+    "instructions": [
+      "Cut 3 ripe tomatoes and 200 g fresh mozzarella into equal slices.",
+      "Alternate them on a platter with a handful of basil leaves.",
+      "Drizzle with olive oil and season with salt and pepper just before serving."
+    ],
+    "image": "caprese-salad.webp",
+    "amounts": {
+      "tomato": "3 ripe tomatoes",
+      "mozzarella": "200 g fresh mozzarella",
+      "basil": "1 handful basil"
+    },
+    "seasoning": [
+      "¼ tsp black pepper"
+    ],
+    "pantry": [
+      "olive oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "tomato",
+      "mozzarella"
+    ],
+    "secondary": [
+      "basil"
+    ],
+    "meals": [
+      "Snacks",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Tomato mozzarella salad",
+      "কাপ্রেসে সালাদ",
+      "Insalata Caprese"
+    ]
+  },
+  {
+    "name": "Spinach Frittata",
+    "cuisine": "Italian",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "egg",
+      "spinach"
+    ],
+    "optional": [
+      "cheese"
+    ],
+    "spices": [
+      "black pepper"
+    ],
+    "instructions": [
+      "Heat the oven to 190°C. Wilt 180 g spinach in a lightly oiled ovenproof skillet over medium heat until excess moisture evaporates.",
+      "Pour over 5 eggs beaten with salt and pepper. Cook until edges firm up.",
+      "Bake at 190°C for 8–12 minutes until the center is set.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "spinach-frittata.webp",
+    "amounts": {
+      "egg": "5 eggs",
+      "spinach": "180 g spinach"
+    },
+    "seasoning": [
+      "¼ tsp black pepper"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "egg",
+      "spinach"
+    ],
+    "secondary": [],
+    "meals": [
+      "Breakfast",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Spinach egg frittata",
+      "পালং শাকের ফ্রিটাটা",
+      "Frittata di Spinaci"
+    ]
+  },
+  {
+    "name": "Pasta e Ceci",
+    "cuisine": "Italian",
+    "minutes": 35,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "pasta",
+      "chickpea"
+    ],
+    "optional": [
+      "tomato",
+      "carrot"
+    ],
+    "spices": [
+      "rosemary",
+      "garlic"
+    ],
+    "instructions": [
+      "Fry rosemary and garlic gently in olive oil. Add 1½ cups cooked chickpeas.",
+      "Mash half the beans, add 3 cups water and bring to a boil.",
+      "Stir in 120 g small pasta. Simmer for the time on the package, stirring often and adding hot water if needed, until the pasta is tender in a creamy broth."
+    ],
+    "image": "pasta-e-ceci.webp",
+    "amounts": {
+      "pasta": "120 g small pasta",
+      "chickpea": "1½ cups cooked chickpeas"
+    },
+    "seasoning": [
+      "½ tsp dried rosemary",
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "olive oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "pasta",
+      "chickpea"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Pasta with chickpeas",
+      "ছোলা পাস্তা",
+      "Pasta Ceci"
+    ]
+  },
+  {
+    "name": "Garlic Bruschetta",
+    "cuisine": "Italian",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "bread",
+      "tomato"
+    ],
+    "optional": [
+      "basil"
+    ],
+    "spices": [
+      "garlic"
+    ],
+    "instructions": [
+      "Dice 3 tomatoes, salt lightly and drain for 5 minutes.",
+      "Grill 4 thick bread slices on both sides. Rub hot toast with a cut garlic clove.",
+      "Spoon on tomatoes and finish with olive oil."
+    ],
+    "image": "garlic-bruschetta.webp",
+    "amounts": {
+      "bread": "4 thick bread slices",
+      "tomato": "3 tomatoes"
+    },
+    "seasoning": [
+      "1 garlic clove"
+    ],
+    "pantry": [
+      "olive oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "bread",
+      "tomato"
+    ],
+    "secondary": [],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Tomato bruschetta",
+      "টমেটো ব্রুসকেটা",
+      "Bruschetta al Pomodoro"
+    ]
+  },
+  {
+    "name": "Buttermilk-Style Pancakes",
+    "cuisine": "Western",
+    "minutes": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "flour",
+      "milk",
+      "egg"
+    ],
+    "optional": [
+      "berries"
+    ],
+    "spices": [
+      "cinnamon"
+    ],
+    "instructions": [
+      "Mix ¾ cup milk with 1 tsp vinegar and rest 5 minutes.",
+      "Whisk in 1 egg and 1 tbsp oil. Fold into 1 cup flour with cinnamon, 1 tsp baking powder and 1 tbsp sugar.",
+      "Cook ¼-cup rounds on a lightly oiled griddle over medium heat for 2–3 minutes until bubbles pop. Flip and cook 1–2 minutes longer until the centers are set.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "buttermilk-style-pancakes.webp",
+    "amounts": {
+      "flour": "1 cup flour",
+      "milk": "¾ cup milk",
+      "egg": "1 egg"
+    },
+    "seasoning": [
+      "½ tsp cinnamon"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste",
+      "1 tbsp sugar",
+      "1 tsp vinegar",
+      "1 tsp baking powder"
+    ],
+    "primary": [
+      "flour",
+      "milk"
+    ],
+    "secondary": [
+      "egg"
+    ],
+    "meals": [
+      "Breakfast"
+    ],
+    "aliases": [
+      "Buttermilk pancakes",
+      "বাটারমিল্ক প্যানকেক",
+      "Fluffy Pancakes"
+    ]
+  },
+  {
+    "name": "Oven Potato Wedges",
+    "cuisine": "Western",
+    "minutes": 50,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "potato"
+    ],
+    "optional": [
+      "parsley"
+    ],
+    "spices": [
+      "paprika",
+      "garlic powder"
+    ],
+    "instructions": [
+      "Heat oven to 220°C. Scrub 3 potatoes and cut into even wedges.",
+      "Pat dry and coat with 1 tbsp oil, salt and spices.",
+      "Spread cut side down and roast 30 minutes, turning once, until fluffy inside."
+    ],
+    "image": "oven-potato-wedges.webp",
+    "amounts": {
+      "potato": "3 potatoes"
+    },
+    "seasoning": [
+      "1 tsp paprika",
+      "½ tsp garlic powder"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "potato"
+    ],
+    "secondary": [],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Baked potato wedges",
+      "আলুর ওয়েজেস",
+      "Potato Wedges"
+    ]
+  },
+  {
+    "name": "Grilled Cheese",
+    "cuisine": "Western",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "bread",
+      "cheese"
+    ],
+    "optional": [
+      "tomato"
+    ],
+    "spices": [
+      "black pepper"
+    ],
+    "instructions": [
+      "Sandwich 100 g sliced cheese and pepper between 4 slices of bread.",
+      "Brush outsides lightly with oil and toast over medium-low heat.",
+      "Flip when golden, after about 3 minutes. Cover briefly to melt the cheese and cook until the second side is crisp. Slice diagonally."
+    ],
+    "image": "grilled-cheese.webp",
+    "amounts": {
+      "bread": "4 bread slices",
+      "cheese": "100 g cheese"
+    },
+    "seasoning": [
+      "¼ tsp black pepper"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste"
+    ],
+    "primary": [
+      "bread",
+      "cheese"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal",
+      "Breakfast",
+      "Snacks"
+    ],
+    "aliases": [
+      "Grilled cheese sandwich",
+      "গ্রিলড চিজ স্যান্ডউইচ",
+      "Cheese Toastie"
+    ]
+  },
+  {
+    "name": "Banana Oat Porridge",
+    "cuisine": "Western",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "oats",
+      "banana"
+    ],
+    "optional": [
+      "milk"
+    ],
+    "spices": [
+      "cinnamon"
+    ],
+    "instructions": [
+      "Bring 2 cups water and a pinch of salt to a boil.",
+      "Stir in 1 cup rolled oats and simmer 6 minutes.",
+      "Mash 1 banana into the oats. Top with a second sliced banana and cinnamon."
+    ],
+    "image": "banana-oat-porridge.webp",
+    "amounts": {
+      "oats": "1 cup rolled oats",
+      "banana": "2 bananas"
+    },
+    "seasoning": [
+      "½ tsp cinnamon"
+    ],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "oats",
+      "banana"
+    ],
+    "secondary": [],
+    "meals": [
+      "Breakfast"
+    ],
+    "aliases": [
+      "Banana oatmeal",
+      "কলার ওটস",
+      "Banana Porridge"
+    ]
+  },
+  {
+    "name": "French Toast",
+    "cuisine": "Western",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "bread",
+      "egg",
+      "milk"
+    ],
+    "optional": [
+      "berries"
+    ],
+    "spices": [
+      "cinnamon"
+    ],
+    "instructions": [
+      "Whisk 2 eggs with ½ cup milk, cinnamon and 1 tsp sugar.",
+      "Dip 4 slices of sturdy bread in the custard, coating both sides.",
+      "Pan-fry in a lightly oiled skillet on medium-low heat for 3–4 minutes per side until golden and fully set inside.",
+      "Check that the center reaches 71°C before serving."
+    ],
+    "image": "french-toast.webp",
+    "amounts": {
+      "bread": "4 bread slices",
+      "egg": "2 eggs",
+      "milk": "½ cup milk"
+    },
+    "seasoning": [
+      "½ tsp cinnamon"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt to taste",
+      "1 tsp sugar"
+    ],
+    "primary": [
+      "bread",
+      "egg"
+    ],
+    "secondary": [
+      "milk"
+    ],
+    "meals": [
+      "Breakfast",
+      "Snacks"
+    ],
+    "aliases": [
+      "Eggy bread",
+      "ফ্রেঞ্চ টোস্ট",
+      "Pain Perdu"
+    ]
+  },
+  {
+    "name": "Apple Crumble",
+    "cuisine": "Western",
+    "minutes": 50,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "apple",
+      "oats",
+      "butter"
+    ],
+    "optional": [
+      "walnut"
+    ],
+    "spices": [
+      "cinnamon"
+    ],
+    "instructions": [
+      "Heat oven to 190°C. Core and thinly slice 3 apples. Toss with cinnamon in a small baking dish.",
+      "Rub 3 tbsp cold butter into ¾ cup oats with 2 tbsp sugar.",
+      "Sprinkle over apples and bake at 190°C for 28 minutes until bubbling and tender."
+    ],
+    "image": "apple-crumble.webp",
+    "amounts": {
+      "apple": "3 apples",
+      "oats": "¾ cup oats",
+      "butter": "3 tbsp butter"
+    },
+    "seasoning": [
+      "½ tsp cinnamon"
+    ],
+    "pantry": [
+      "2 tbsp sugar"
+    ],
+    "primary": [
+      "apple"
+    ],
+    "secondary": [
+      "oats",
+      "butter"
+    ],
+    "meals": [
+      "Dessert"
+    ],
+    "aliases": [
+      "Apple oat crumble",
+      "আপেল ক্রাম্বল",
+      "Apple Crisp"
+    ]
+  },
+  {
+    "name": "Black Bean Tacos",
+    "cuisine": "Mexican",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "black bean",
+      "tortilla",
+      "lime"
+    ],
+    "optional": [
+      "avocado"
+    ],
+    "spices": [
+      "cumin",
+      "smoked paprika"
+    ],
+    "instructions": [
+      "Simmer 1½ cups cooked black beans with spices and ¼ cup water for 8 minutes.",
+      "Mash lightly and squeeze in juice of ½ lime.",
+      "Warm 4 corn tortillas on a dry skillet and divide beans between them."
+    ],
+    "image": "black-bean-tacos.webp",
+    "amounts": {
+      "black bean": "1½ cups cooked black beans",
+      "tortilla": "4 corn tortillas",
+      "lime": "½ lime"
+    },
+    "seasoning": [
+      "½ tsp cumin",
+      "½ tsp smoked paprika"
+    ],
+    "pantry": [
+      "salt to taste"
+    ],
+    "primary": [
+      "black bean"
+    ],
+    "secondary": [
+      "tortilla",
+      "lime"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Mexican black bean tacos",
+      "ব্ল্যাক বিন টাকোস",
+      "Tacos de Frijoles"
+    ]
+  },
+  {
+    "name": "Corn Quesadillas",
+    "cuisine": "Mexican",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "corn",
+      "tortilla",
+      "cheese"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "chili flakes"
+    ],
+    "instructions": [
+      "Toast 1 cup drained corn in a dry skillet until charred in spots.",
+      "Scatter 1 cup shredded cheese, chili and corn over half of each of 2 large tortillas. Fold closed.",
+      "Toast in a dry skillet over medium heat for 2–3 minutes per side until crisp and melted. Cut into triangles."
+    ],
+    "image": "corn-quesadillas.webp",
+    "amounts": {
+      "corn": "1 cup corn",
+      "tortilla": "2 large tortillas",
+      "cheese": "1 cup shredded cheese"
+    },
+    "seasoning": [
+      "¼ tsp chili flakes"
+    ],
+    "pantry": [],
+    "primary": [
+      "corn",
+      "cheese"
+    ],
+    "secondary": [
+      "tortilla"
+    ],
+    "meals": [
+      "Snacks",
+      "Main Meal"
+    ],
+    "aliases": [
+      "Corn and cheese quesadilla",
+      "কর্ন কেসাডিয়া",
+      "Corn Quesadilla"
+    ]
+  },
+  {
+    "name": "Greek Village Salad",
+    "cuisine": "Greek",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "cucumber",
+      "tomato",
+      "feta"
+    ],
+    "optional": [
+      "olive"
+    ],
+    "spices": [
+      "oregano"
+    ],
+    "instructions": [
+      "Slice 1 cucumber and cut 3 tomatoes into wedges.",
+      "Toss with 2 tbsp olive oil, 1 tbsp vinegar and oregano. Let stand for 5 minutes.",
+      "Lay 120 g feta on top and spoon the collected juices over it."
+    ],
+    "image": "greek-village-salad.webp",
+    "amounts": {
+      "cucumber": "1 cucumber",
+      "tomato": "3 tomatoes",
+      "feta": "120 g feta"
+    },
+    "seasoning": [
+      "½ tsp dried oregano"
+    ],
+    "pantry": [
+      "olive oil",
+      "salt to taste",
+      "1 tbsp vinegar"
+    ],
+    "primary": [
+      "cucumber",
+      "tomato",
+      "feta"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Greek salad",
+      "গ্রিক সালাদ",
+      "Horiatiki"
+    ]
+  },
+  {
+    "name": "Cucumber Sunomono",
+    "cuisine": "Japanese",
+    "minutes": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "cucumber",
+      "sesame"
+    ],
+    "optional": [
+      "seaweed"
+    ],
+    "spices": [],
+    "instructions": [
+      "Slice 2 cucumbers very thinly and toss with ½ tsp salt. Rest for 8 minutes.",
+      "Squeeze dry. Dissolve 2 tsp sugar in 2 tbsp rice vinegar.",
+      "Dress the slices and sprinkle with 1 tbsp toasted sesame seeds."
+    ],
+    "image": "cucumber-sunomono.webp",
+    "amounts": {
+      "cucumber": "2 cucumbers",
+      "sesame": "1 tbsp sesame seeds"
+    },
+    "seasoning": [],
+    "pantry": [
+      "½ tsp salt",
+      "2 tsp sugar",
+      "2 tbsp rice vinegar"
+    ],
+    "primary": [
+      "cucumber"
+    ],
+    "secondary": [
+      "sesame"
+    ],
+    "meals": [
+      "Snacks"
+    ],
+    "aliases": [
+      "Japanese cucumber salad",
+      "জাপানি শসার সালাদ",
+      "Kyuri Sunomono"
+    ]
+  },
+  {
+    "name": "Kimchi Fried Rice",
+    "cuisine": "Korean",
+    "minutes": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "required": [
+      "kimchi",
+      "rice"
+    ],
+    "optional": [
+      "fried egg"
+    ],
+    "spices": [
+      "garlic"
+    ],
+    "instructions": [
+      "Chop 1 cup kimchi, reserving 2 tbsp brine.",
+      "Fry garlic and kimchi in oil until the edges brown.",
+      "Add 2 cups cooked rice and reserved brine. Stir-fry for 3–4 minutes until hot throughout, then press against the pan for 2 minutes to crisp the underside.",
+      "If using leftover rice, reheat it to 74°C throughout."
+    ],
+    "image": "kimchi-fried-rice.webp",
+    "amounts": {
+      "kimchi": "1 cup kimchi",
+      "rice": "2 cups cooked rice"
+    },
+    "seasoning": [
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "cooking oil"
+    ],
+    "rice_state": "cooked",
+    "primary": [
+      "kimchi",
+      "rice"
+    ],
+    "secondary": [],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Korean kimchi fried rice",
+      "কিমচি ফ্রাইড রাইস",
+      "Kimchi Bokkeumbap"
+    ]
+  },
+  {
+    "name": "Lamb Yakhni Pulao",
+    "cuisine": "Pakistani",
+    "difficulty": "Medium",
+    "minutes": 115,
+    "servings": 2,
+    "required": [
+      "lamb",
+      "rice",
+      "onion"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "fennel seeds",
+      "coriander seeds",
+      "cloves",
+      "garlic cloves",
+      "ginger"
+    ],
+    "seasoning": [
+      "1 tsp fennel seeds",
+      "1 tsp coriander seeds",
+      "3 cloves",
+      "3 garlic cloves",
+      "2 cm ginger"
+    ],
+    "amounts": {
+      "lamb": "400 g bone-in lamb shoulder pieces",
+      "rice": "1 cup basmati rice",
+      "onion": "1 large onion"
+    },
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "instructions": [
+      "Put the lamb, a quarter of the onion, garlic, ginger and whole spices in a pot with 4 cups water and salt. Bring to a simmer, skim and cover. Simmer gently for 70–85 minutes until fork-tender.",
+      "Rinse the rice, soak for 20 minutes and drain. Lift out the lamb and strain the stock. Measure 1½ cups, topping up with water if needed.",
+      "Thinly slice the remaining onion. Fry in oil until golden and reserve a spoonful for garnish. Brown the drained lamb with the rest for 3 minutes.",
+      "Stir in the rice and measured stock. Bring to a boil, cover tightly and cook on low for 15 minutes until absorbed. Rest off heat for 10 minutes, then fluff and top with reserved onion."
+    ],
+    "image": "lamb-yakhni-pulao.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "primary": [
+      "lamb",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Lamb stock pilaf",
+      "ল্যাম্ব ইয়াখনি পোলাও",
+      "Lamb Yakhni Pilau"
+    ]
+  },
+  {
+    "name": "Lamb Biryani",
+    "cuisine": "Pakistani",
+    "difficulty": "Hard",
+    "minutes": 145,
+    "servings": 2,
+    "required": [
+      "lamb",
+      "rice",
+      "onion",
+      "yogurt",
+      "tomato"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "spices": [
+      "garam masala",
+      "grated ginger",
+      "garlic cloves",
+      "chili powder",
+      "turmeric",
+      "pinch saffron"
+    ],
+    "seasoning": [
+      "1 tsp garam masala",
+      "1 tsp grated ginger",
+      "2 garlic cloves",
+      "½ tsp chili powder",
+      "¼ tsp turmeric",
+      "1 pinch saffron"
+    ],
+    "amounts": {
+      "lamb": "400 g boneless lamb shoulder cubes",
+      "rice": "1 cup basmati rice",
+      "onion": "1 large onion",
+      "yogurt": "½ cup plain yogurt",
+      "tomato": "1 large tomato"
+    },
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "instructions": [
+      "Whisk yogurt with ginger, minced garlic, garam masala, chili, turmeric and salt. Coat the lamb and refrigerate for 20 minutes. Soak saffron in 2 tbsp hot water.",
+      "Fry the thinly sliced onion in oil until golden and set half aside. Add the lamb with its marinade, diced tomato and ½ cup water. Cover and simmer gently for 65–85 minutes, stirring occasionally and adding water if needed, until tender. Uncover and reduce to a thick masala.",
+      "Rinse the rice. Boil in plenty of salted water for 5–7 minutes until the grains are tender outside with firm centers. Drain well.",
+      "Spread rice over the lamb, sprinkle with saffron water and reserved onion, and seal with a tight lid. Steam on the lowest heat for 18 minutes until rice is tender, rest for 10 minutes and lift through both layers to serve."
+    ],
+    "image": "lamb-biryani.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "primary": [
+      "lamb",
+      "rice"
+    ],
+    "secondary": [
+      "onion",
+      "yogurt",
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Pakistani lamb biryani",
+      "ল্যাম্ব বিরিয়ানি",
+      "Lamb Biryani Recipe"
+    ]
+  },
+  {
+    "name": "Lamb Kabsa",
+    "cuisine": "Middle Eastern",
+    "difficulty": "Medium",
+    "minutes": 120,
+    "servings": 2,
+    "required": [
+      "lamb",
+      "rice",
+      "tomato",
+      "onion"
+    ],
+    "optional": [
+      "almonds",
+      "raisins"
+    ],
+    "spices": [
+      "dried lime",
+      "cinnamon",
+      "cardamom pods",
+      "ground coriander",
+      "paprika"
+    ],
+    "seasoning": [
+      "1 dried lime",
+      "½ tsp cinnamon",
+      "3 cardamom pods",
+      "½ tsp ground coriander",
+      "½ tsp paprika"
+    ],
+    "amounts": {
+      "lamb": "400 g bone-in lamb pieces",
+      "rice": "1 cup basmati rice",
+      "tomato": "2 tomatoes",
+      "onion": "1 onion"
+    },
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "instructions": [
+      "Brown the lamb in hot oil, then add the chopped onion and soften for 5 minutes. Stir in grated tomatoes, pierced dried lime and remaining spices.",
+      "Add 3 cups water and salt. Cover and simmer for 75–90 minutes until the lamb is tender. Rinse and drain the rice.",
+      "Lift out the lamb. Discard whole spices and measure 1¾ cups tomato broth, adding water if needed. Return the broth to the pot and bring to a boil.",
+      "Add rice and place lamb on top. Cover and cook on low for 16–18 minutes until absorbed. Rest for 10 minutes, fluff and garnish with toasted almonds and raisins if desired."
+    ],
+    "image": "lamb-kabsa.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    },
+    "primary": [
+      "lamb",
+      "rice"
+    ],
+    "secondary": [
+      "tomato",
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Arabian lamb rice",
+      "ল্যাম্ব কাবসা",
+      "Kabsa Lahm"
+    ]
+  },
+  {
+    "name": "Lamb and Rice Stuffed Peppers",
+    "cuisine": "Middle Eastern",
+    "difficulty": "Medium",
+    "minutes": 65,
+    "servings": 2,
+    "required": [
+      "lamb",
+      "rice",
+      "bell pepper",
+      "tomato"
+    ],
+    "optional": [
+      "parsley"
+    ],
+    "spices": [
+      "allspice",
+      "cumin",
+      "garlic clove"
+    ],
+    "seasoning": [
+      "½ tsp allspice",
+      "½ tsp cumin",
+      "1 garlic clove"
+    ],
+    "amounts": {
+      "lamb": "220 g boneless lamb finely chopped",
+      "rice": "1 cup cooked rice",
+      "bell pepper": "2 large red bell peppers",
+      "tomato": "2 ripe tomatoes"
+    },
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "instructions": [
+      "Heat the oven to 200°C. Slice the tops off the peppers and scoop out seeds. Stand upright in a small baking dish and bake for 12 minutes.",
+      "Sauté the finely chopped lamb in oil with cumin, allspice and crushed garlic, breaking up clumps until it reaches 71°C. Grate in one tomato and reduce until thick.",
+      "Mix in rice and season. Fill the peppers loosely. Grate the remaining tomato around the peppers with ¼ cup water.",
+      "Cover and bake for 25 minutes, then uncover for 8–10 minutes until peppers are tender and the filling reaches 74°C."
+    ],
+    "image": "lamb-and-rice-stuffed-peppers.webp",
+    "rice_state": "cooked",
+    "primary": [
+      "lamb",
+      "bell pepper",
+      "rice"
+    ],
+    "secondary": [
+      "tomato"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Peppers stuffed with lamb and rice",
+      "ভেড়ার মাংসের স্টাফড ক্যাপসিকাম",
+      "Lamb Stuffed Peppers"
+    ]
+  },
+  {
+    "name": "Khashir Mangsho",
+    "cuisine": "Bangladeshi",
+    "difficulty": "Medium",
+    "minutes": 130,
+    "servings": 2,
+    "required": [
+      "goat",
+      "potato",
+      "onion"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "ginger paste",
+      "garlic paste",
+      "ground cumin",
+      "turmeric",
+      "chili powder",
+      "garam masala"
+    ],
+    "seasoning": [
+      "1 tbsp ginger paste",
+      "1 tbsp garlic paste",
+      "1 tsp ground cumin",
+      "½ tsp turmeric",
+      "½ tsp chili powder",
+      "½ tsp garam masala"
+    ],
+    "amounts": {
+      "goat": "400 g bone-in goat pieces",
+      "potato": "2 small potatoes",
+      "onion": "2 onions"
+    },
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "instructions": [
+      "Peel and halve the potatoes. Rub with a pinch of the turmeric, brown in oil and lift out.",
+      "Brown thinly sliced onions in the pot. Add ginger, garlic, cumin, chili and remaining turmeric with a splash of water. Cook to a paste.",
+      "Turn the goat in the paste over medium heat for 8 minutes until coated. Add 2 cups hot water and salt. Cover and simmer for 70–90 minutes until nearly tender, adding water as needed.",
+      "Return potatoes and simmer for 20 minutes or until both potatoes and goat are fork-tender. Sprinkle with garam masala."
+    ],
+    "image": "khashir-mangsho.webp",
+    "primary": [
+      "goat"
+    ],
+    "secondary": [
+      "potato",
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bangladeshi goat curry",
+      "খাসির মাংস রান্না",
+      "Bangladeshi mutton curry",
+      "Goat curry",
+      "ছাগলের মাংস রান্না",
+      "Khasir Mangsho",
+      "Khashir Mangso",
+      "খাসির মাংসের ঝোল",
+      "খাসির মাংস ভুনা",
+      "খাসির মাংস",
+      "Bengali goat curry",
+      "Bangla mutton curry",
+      "Khasir Mangso",
+      "Khasir Mangser Jhol",
+      "Khashir Mangsho Kosha",
+      "বাংলাদেশি মাটন কারি"
+    ]
+  },
+  {
+    "name": "Macher Bhuna",
+    "cuisine": "Bangladeshi",
+    "difficulty": "Medium",
+    "minutes": 40,
+    "servings": 2,
+    "required": [
+      "fish",
+      "tomato",
+      "onion"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "spices": [
+      "turmeric",
+      "ground cumin",
+      "garlic cloves",
+      "green chili"
+    ],
+    "seasoning": [
+      "½ tsp turmeric",
+      "½ tsp ground cumin",
+      "2 garlic cloves",
+      "1 green chili"
+    ],
+    "amounts": {
+      "fish": "2 thick fish steaks",
+      "tomato": "2 ripe tomatoes",
+      "onion": "1 large onion"
+    },
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "instructions": [
+      "Pat the fish dry. Rub with salt and half the turmeric. Sear in oil for 2 minutes per side and lift onto a plate.",
+      "In the same pan brown thinly sliced onion. Add minced garlic, cumin and remaining turmeric with a splash of water.",
+      "Stir in chopped tomatoes and cook for 8–10 minutes, pressing until the sauce is thick and glossy.",
+      "Nestle fish in the sauce with the split chili and ¼ cup water. Cover and cook gently for 6–10 minutes until the center reaches 63°C. Uncover briefly to reduce the sauce around the steaks."
+    ],
+    "image": "macher-bhuna.webp",
+    "primary": [
+      "fish"
+    ],
+    "secondary": [
+      "tomato",
+      "onion"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Bengali fish bhuna",
+      "মাছ ভুনা",
+      "Mach Bhuna"
+    ]
+  },
+  {
+    "name": "Shrimp Pad Thai",
+    "cuisine": "Thai",
+    "difficulty": "Medium",
+    "minutes": 35,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "noodle",
+      "tamarind",
+      "bean sprout"
+    ],
+    "optional": [
+      "peanut",
+      "lime",
+      "scrambled egg"
+    ],
+    "spices": [
+      "garlic cloves",
+      "chili flakes"
+    ],
+    "seasoning": [
+      "2 garlic cloves",
+      "¼ tsp chili flakes"
+    ],
+    "amounts": {
+      "shrimp": "220 g peeled shrimp",
+      "noodle": "150 g flat rice noodles",
+      "tamarind": "2 tbsp mild tamarind pulp",
+      "bean sprout": "1 cup bean sprouts"
+    },
+    "pantry": [
+      "2 tbsp oil",
+      "1½ tbsp fish sauce",
+      "1 tbsp brown sugar"
+    ],
+    "instructions": [
+      "Soak or cook noodles according to the package until pliable but firm. Drain. Stir tamarind, fish sauce and sugar with 3 tbsp warm water.",
+      "Stir-fry shrimp in half the oil until opaque and firm throughout, about 3 minutes. Transfer to a clean plate.",
+      "Briefly fry minced garlic and chili in remaining oil. Add noodles and sauce. Toss until absorbed and tender, adding water a spoonful at a time.",
+      "Toss in bean sprouts and cook thoroughly until steaming and tender. Return shrimp to warm through. Finish with crushed peanuts and lime if desired."
+    ],
+    "image": "shrimp-pad-thai.webp",
+    "varieties": {
+      "noodle": "rice noodle"
+    },
+    "primary": [
+      "shrimp",
+      "noodle"
+    ],
+    "secondary": [
+      "tamarind",
+      "bean sprout"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Prawn pad thai",
+      "চিংড়ি প্যাড থাই",
+      "Pad Thai Goong"
+    ]
+  },
+  {
+    "name": "Black Pepper Beef Noodles",
+    "cuisine": "Chinese",
+    "difficulty": "Easy",
+    "minutes": 30,
+    "servings": 2,
+    "required": [
+      "beef",
+      "noodle",
+      "bell pepper"
+    ],
+    "optional": [
+      "scallion",
+      "bean sprout"
+    ],
+    "spices": [
+      "coarsely ground black pepper",
+      "garlic cloves"
+    ],
+    "seasoning": [
+      "1 tsp coarsely ground black pepper",
+      "2 garlic cloves"
+    ],
+    "amounts": {
+      "beef": "250 g sirloin steak",
+      "noodle": "160 g wheat noodles",
+      "bell pepper": "1 red bell pepper"
+    },
+    "pantry": [
+      "2 tbsp soy sauce",
+      "1 tsp cornstarch",
+      "1 tbsp oil"
+    ],
+    "instructions": [
+      "Slice beef thinly across the grain. Toss with half the soy sauce and cornstarch. Boil the noodles just until tender and drain.",
+      "Heat oil in a wide skillet. Sear beef in a single layer in batches until it reaches 63°C. Rest on a clean plate for at least 3 minutes.",
+      "Stir-fry the sliced pepper for 3 minutes. Add minced garlic and black pepper, then stir in the remaining soy sauce and 2 tbsp water.",
+      "Toss the noodles and beef in the pan until the glossy sauce coats the strands."
+    ],
+    "image": "black-pepper-beef-noodles.webp",
+    "varieties": {
+      "noodle": "wheat noodle"
+    },
+    "primary": [
+      "beef",
+      "noodle"
+    ],
+    "secondary": [
+      "bell pepper"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Pepper beef stir fry noodles",
+      "বিফ নুডলস",
+      "Beef Chow Mein"
+    ]
+  },
+  {
+    "name": "Shrimp Fried Rice",
+    "cuisine": "Chinese",
+    "difficulty": "Easy",
+    "minutes": 20,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "rice",
+      "peas"
+    ],
+    "optional": [
+      "scallion",
+      "scrambled egg",
+      "carrot"
+    ],
+    "spices": [
+      "garlic cloves",
+      "white pepper"
+    ],
+    "seasoning": [
+      "2 garlic cloves",
+      "¼ tsp white pepper"
+    ],
+    "amounts": {
+      "shrimp": "200 g peeled shrimp",
+      "rice": "2 cups cooked rice",
+      "peas": "½ cup peas"
+    },
+    "pantry": [
+      "1 tbsp oil",
+      "1 tbsp soy sauce"
+    ],
+    "instructions": [
+      "Pat shrimp dry. Break up any clumps of chilled rice. Cook peas according to package directions and drain.",
+      "Heat oil in a wok. Stir-fry shrimp until firm and opaque throughout, about 3 minutes. Transfer to a clean plate.",
+      "Fry minced garlic for 20 seconds. Add rice and spread over the hot surface, turning for 3–4 minutes. Stir in peas and soy sauce.",
+      "Return shrimp and season with white pepper. Toss until the rice reaches 74°C throughout."
+    ],
+    "image": "shrimp-fried-rice.webp",
+    "rice_state": "cooked",
+    "primary": [
+      "shrimp",
+      "rice"
+    ],
+    "secondary": [
+      "peas"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Prawn fried rice",
+      "চিংড়ি ফ্রাইড রাইস",
+      "Shrimp Egg Fried Rice"
+    ]
+  },
+  {
+    "name": "Hainanese Chicken Rice",
+    "cuisine": "Chinese",
+    "difficulty": "Medium",
+    "minutes": 60,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "rice",
+      "cucumber"
+    ],
+    "optional": [
+      "scallion",
+      "chili sauce"
+    ],
+    "spices": [
+      "ginger",
+      "garlic cloves"
+    ],
+    "seasoning": [
+      "4 cm ginger",
+      "3 garlic cloves"
+    ],
+    "amounts": {
+      "chicken": "2 boneless skin-on chicken breasts",
+      "rice": "1 cup jasmine rice",
+      "cucumber": "½ cucumber"
+    },
+    "pantry": [
+      "1 tbsp oil",
+      "salt",
+      "soy sauce"
+    ],
+    "instructions": [
+      "Put the chicken in a snug pot with half the ginger sliced, salt and enough water to cover. Bring to a gentle simmer. Cover and poach for about 15–20 minutes until the thickest part reaches 74°C.",
+      "Lift out chicken, cover and keep warm. Strain the broth. Rinse the rice and drain thoroughly.",
+      "Fry minced garlic and remaining grated ginger in oil for 1 minute. Stir in rice and 1¼ cups hot broth. Bring to a boil, cover and cook on low for 15 minutes. Rest for 10 minutes.",
+      "Slice the chicken across the grain and arrange over the rice with sliced cucumber and a drizzle of soy sauce."
+    ],
+    "image": "hainanese-chicken-rice.webp",
+    "rice_state": "dry",
+    "primary": [
+      "chicken",
+      "rice"
+    ],
+    "secondary": [
+      "cucumber"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Hainan chicken rice",
+      "হাইনানিজ চিকেন রাইস",
+      "Hainanese Poached Chicken Rice"
+    ]
+  },
+  {
+    "name": "Mutton Rogan Josh",
+    "cuisine": "Indian",
+    "difficulty": "Medium",
+    "minutes": 135,
+    "servings": 2,
+    "required": [
+      "mutton",
+      "yogurt"
+    ],
+    "optional": [],
+    "spices": [
+      "Kashmiri chili powder",
+      "ground fennel",
+      "ground ginger",
+      "cardamom pods",
+      "cinnamon stick"
+    ],
+    "seasoning": [
+      "2 tsp Kashmiri chili powder",
+      "1 tsp ground fennel",
+      "½ tsp ground ginger",
+      "2 cardamom pods",
+      "1 cinnamon stick"
+    ],
+    "amounts": {
+      "mutton": "400 g mature sheep shoulder cubes",
+      "yogurt": "½ cup plain full-fat yogurt"
+    },
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "instructions": [
+      "Whisk the yogurt until smooth. Mix chili powder with 3 tbsp water. Warm the cardamom and cinnamon in oil until fragrant.",
+      "Brown the mutton on all sides. Reduce heat and stir in the chili paste, fennel and ginger. Add salt and 1½ cups hot water.",
+      "Cover and simmer gently for 90–110 minutes, stirring occasionally and adding hot water as needed, until fork-tender.",
+      "Whisk a few spoonfuls of warm gravy into the yogurt. Lower the heat and slowly stir it into the pot. Heat gently without boiling until the sauce coats the meat. Remove whole spices."
+    ],
+    "image": "mutton-rogan-josh.webp",
+    "primary": [
+      "mutton"
+    ],
+    "secondary": [
+      "yogurt"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Kashmiri mutton curry",
+      "মাটন রোগান জোশ",
+      "Rogan Josh Mutton"
+    ]
+  },
+  {
+    "name": "Lemon Garlic Shrimp Spaghetti",
+    "cuisine": "Italian",
+    "difficulty": "Easy",
+    "minutes": 25,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "pasta",
+      "lemon"
+    ],
+    "optional": [
+      "parsley"
+    ],
+    "spices": [
+      "garlic cloves",
+      "chili flakes"
+    ],
+    "seasoning": [
+      "3 garlic cloves",
+      "¼ tsp chili flakes"
+    ],
+    "amounts": {
+      "shrimp": "220 g peeled shrimp",
+      "pasta": "180 g spaghetti",
+      "lemon": "1 lemon"
+    },
+    "pantry": [
+      "2 tbsp olive oil",
+      "salt"
+    ],
+    "instructions": [
+      "Boil spaghetti in salted water until al dente. Reserve ½ cup cooking water before draining. Zest and juice the lemon.",
+      "Warm sliced garlic and chili flakes in olive oil over medium-low heat until fragrant. Increase heat and sauté shrimp until opaque and firm throughout, about 3 minutes.",
+      "Toss spaghetti with the shrimp and enough pasta water to coat the strands. Remove from heat and add lemon zest and juice to taste. Finish with parsley if desired."
+    ],
+    "image": "lemon-garlic-shrimp-spaghetti.webp",
+    "primary": [
+      "shrimp",
+      "pasta"
+    ],
+    "secondary": [
+      "lemon"
+    ],
+    "meals": [
+      "Main Meal"
+    ],
+    "aliases": [
+      "Lemon garlic shrimp pasta",
+      "চিংড়ি স্প্যাগেটি",
+      "Garlic Prawn Spaghetti"
+    ]
+  },
+  {
+    "name": "Kacchi Biryani",
+    "aliases": [
+      "Dhaka goat biryani",
+      "কাচ্চি বিরিয়ানি",
+      "Dhakai Kacchi",
+      "Kacchi Biriyani",
+      "Kacchi Biryani Recipe"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Hard",
+    "minutes": 210,
+    "servings": 2,
+    "required": [
+      "goat",
+      "rice",
+      "potato",
+      "yogurt",
+      "onion"
+    ],
+    "primary": [
+      "goat",
+      "rice"
+    ],
+    "secondary": [
+      "potato",
+      "yogurt",
+      "onion"
+    ],
+    "amounts": {
+      "goat": "450 g small bone-in goat pieces",
+      "rice": "1 cup basmati rice",
+      "potato": "2 small potatoes",
+      "yogurt": "½ cup plain yogurt",
+      "onion": "1 large onion"
+    },
+    "spices": [
+      "ginger paste",
+      "garlic paste",
+      "garam masala",
+      "chili powder",
+      "kewra water"
+    ],
+    "seasoning": [
+      "1 tbsp ginger paste",
+      "1 tbsp garlic paste",
+      "1 tsp garam masala",
+      "½ tsp chili powder",
+      "1 tsp kewra water"
+    ],
+    "pantry": [
+      "2 tbsp ghee",
+      "salt"
+    ],
+    "optional": [
+      "prunes"
+    ],
+    "instructions": [
+      "Brown sliced onion and peeled halved potatoes separately in ghee. Cool. Mix goat with yogurt, ground spices, garlic, ginger, salt and half the onion. Refrigerate for an hour.",
+      "Soak rinsed rice for 20 minutes, then boil in salted water for 4 minutes until still firm inside. Drain.",
+      "Spread raw marinated meat in a heavy pot. Add potatoes, rice, remaining onions, kewra and ⅓ cup hot water. Seal with foil and a tight lid.",
+      "Heat until steaming, then cook on the lowest heat over a griddle for 90–110 minutes. Check that the rice is tender and goat is fork-tender with the center of the dish at least 74°C. Rest covered 10 minutes."
+    ],
+    "image": "kacchi-biryani.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Khashir Tehari",
+    "aliases": [
+      "Bangladeshi goat tehari",
+      "খাসির তেহারি",
+      "Khasir Tehari",
+      "Mutton Tehari",
+      "খাসির মাংসের তেহারি"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 110,
+    "servings": 2,
+    "required": [
+      "goat",
+      "rice",
+      "onion"
+    ],
+    "primary": [
+      "goat",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "amounts": {
+      "goat": "350 g small boneless goat cubes",
+      "rice": "1 cup aromatic short grain rice",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "ginger paste",
+      "garlic paste",
+      "black pepper",
+      "green chilies",
+      "cardamom pods"
+    ],
+    "seasoning": [
+      "1 tsp ginger paste",
+      "1 tsp garlic paste",
+      "½ tsp black pepper",
+      "3 green chilies",
+      "3 cardamom pods"
+    ],
+    "pantry": [
+      "2 tbsp cooking oil",
+      "salt"
+    ],
+    "optional": [
+      "fried onion"
+    ],
+    "instructions": [
+      "Brown finely sliced onion with cardamom in oil. Fry goat with ginger, garlic, pepper and salt until the meat juices reduce.",
+      "Add 1 cup water. Cover and simmer 60–75 minutes until tender, topping up as needed. Uncover and reduce to an oily coating.",
+      "Lift meat out. Fry rinsed drained rice in the spiced fat for 2 minutes. Add 1½ cups boiling salted water.",
+      "When holes appear in the rice, fold in meat and slit chilies. Cover over very low heat for 15 minutes, then rest for 10 minutes and fluff."
+    ],
+    "image": "khashir-tehari.webp",
+    "rice_state": "dry"
+  },
+  {
+    "name": "Mutton Bhuna Khichuri",
+    "aliases": [
+      "Goat and lentil khichuri",
+      "খাসির মাংসের ভুনা খিচুড়ি",
+      "Khashir Khichuri",
+      "Mutton Khichdi"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 120,
+    "servings": 2,
+    "required": [
+      "goat",
+      "rice",
+      "lentil",
+      "onion"
+    ],
+    "primary": [
+      "goat",
+      "rice"
+    ],
+    "secondary": [
+      "lentil",
+      "onion"
+    ],
+    "amounts": {
+      "goat": "350 g goat shoulder cubes",
+      "rice": "½ cup aromatic rice",
+      "lentil": "⅓ cup split mung lentils",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "turmeric",
+      "cumin",
+      "ginger paste",
+      "bay leaf"
+    ],
+    "seasoning": [
+      "½ tsp turmeric",
+      "1 tsp cumin",
+      "1 tsp ginger paste",
+      "1 bay leaf"
+    ],
+    "pantry": [
+      "1 tbsp ghee",
+      "salt"
+    ],
+    "optional": [
+      "green chili"
+    ],
+    "instructions": [
+      "Toast mung lentils in a dry pot until fragrant. Rinse together with rice and drain.",
+      "Brown sliced onion in ghee. Add spices and goat, season and stir until browned. Simmer covered with 1½ cups water for 70–85 minutes until meat is tender.",
+      "Reduce the liquid to a thick gravy. Stir in grains for 2 minutes and add 2 cups boiling water.",
+      "Cover on low for 22–25 minutes, adding a little hot water if needed. Let the khichuri settle off heat for 8 minutes before fluffing."
+    ],
+    "image": "mutton-bhuna-khichuri.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "lentil": "mung dal"
+    }
+  },
+  {
+    "name": "Morog Polao",
+    "aliases": [
+      "Bangladeshi chicken pilaf",
+      "মোরগ পোলাও",
+      "Morog Pulao"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 65,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "rice",
+      "yogurt",
+      "onion"
+    ],
+    "primary": [
+      "chicken",
+      "rice"
+    ],
+    "secondary": [
+      "yogurt",
+      "onion"
+    ],
+    "amounts": {
+      "chicken": "2 chicken legs",
+      "rice": "1 cup aromatic rice",
+      "yogurt": "⅓ cup plain yogurt",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "cardamom pods",
+      "cinnamon stick",
+      "ginger paste",
+      "garlic paste"
+    ],
+    "seasoning": [
+      "3 cardamom pods",
+      "1 cinnamon stick",
+      "1 tsp ginger paste",
+      "1 tsp garlic paste"
+    ],
+    "pantry": [
+      "2 tbsp ghee",
+      "salt"
+    ],
+    "optional": [
+      "raisin"
+    ],
+    "instructions": [
+      "Fry thinly sliced onion in ghee until golden and reserve half. Add cinnamon and cardamom. Brown chicken on both sides.",
+      "Stir in ginger, garlic, yogurt, salt and ½ cup water. Cover and simmer for 25 minutes until the chicken reaches 74°C.",
+      "Reserve chicken. Measure the cooking liquid and add water to make 1½ cups. Bring to a boil with rinsed rice.",
+      "Lay chicken on top, cover and cook gently for 16 minutes. Rest for 10 minutes and scatter over the reserved onions."
+    ],
+    "image": "morog-polao.webp",
+    "rice_state": "dry"
+  },
+  {
+    "name": "Ilish Polao",
+    "aliases": [
+      "Hilsa fish pulao",
+      "ইলিশ পোলাও",
+      "Ilish Pulao"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 45,
+    "servings": 2,
+    "required": [
+      "fish",
+      "rice",
+      "onion"
+    ],
+    "primary": [
+      "fish",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "amounts": {
+      "fish": "2 hilsa steaks",
+      "rice": "1 cup aromatic rice",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "green chilies",
+      "ginger paste",
+      "cardamom pods"
+    ],
+    "seasoning": [
+      "3 green chilies",
+      "½ tsp ginger paste",
+      "2 cardamom pods"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "fried onion"
+    ],
+    "instructions": [
+      "Salt the fish and sear in hot oil for 2 minutes per side. Set aside without breaking the steaks.",
+      "Soften sliced onion in the fish oil with ginger and cardamom. Fold in rinsed rice. Add 1½ cups hot salted water.",
+      "Simmer covered for 7 minutes. Lay fish and slit chilies over rice and steam covered on low for 10–12 minutes until rice is tender and fish reaches 63°C. Serve carefully around the fine bones."
+    ],
+    "image": "ilish-polao.webp",
+    "rice_state": "dry"
+  },
+  {
+    "name": "Chingri Polao",
+    "aliases": [
+      "Bangladeshi shrimp pilaf",
+      "চিংড়ি পোলাও",
+      "Chingri Pulao"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 40,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "rice",
+      "onion"
+    ],
+    "primary": [
+      "shrimp",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "amounts": {
+      "shrimp": "220 g peeled shrimp",
+      "rice": "1 cup aromatic rice",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "cardamom pods",
+      "green chilies",
+      "ginger paste",
+      "bay leaf"
+    ],
+    "seasoning": [
+      "2 cardamom pods",
+      "2 green chilies",
+      "1 tsp ginger paste",
+      "1 bay leaf"
+    ],
+    "pantry": [
+      "1 tbsp ghee",
+      "salt"
+    ],
+    "optional": [
+      "fried onion"
+    ],
+    "instructions": [
+      "Pat shrimp dry and sauté in ghee until opaque throughout. Transfer to a clean bowl.",
+      "Brown sliced onion in the same pot. Stir in the spices and rinsed drained rice until glossy.",
+      "Add 1½ cups boiling salted water. Cover on low for 15 minutes. Fold shrimp into the hot rice, cover and let stand for 5 minutes."
+    ],
+    "image": "chingri-polao.webp",
+    "rice_state": "dry"
+  },
+  {
+    "name": "Sylheti Beef Akhni",
+    "aliases": [
+      "Sylheti beef rice",
+      "সিলেটি গরুর আখনি",
+      "Beef Akhni",
+      "Gorur Akhni"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 125,
+    "servings": 2,
+    "required": [
+      "beef",
+      "rice",
+      "potato",
+      "onion"
+    ],
+    "primary": [
+      "beef",
+      "rice"
+    ],
+    "secondary": [
+      "potato",
+      "onion"
+    ],
+    "amounts": {
+      "beef": "350 g stewing beef",
+      "rice": "1 cup basmati rice",
+      "potato": "1 potato",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "ginger paste",
+      "garlic paste",
+      "chili powder",
+      "cinnamon stick",
+      "star anise"
+    ],
+    "seasoning": [
+      "1 tsp ginger paste",
+      "1 tsp garlic paste",
+      "½ tsp chili powder",
+      "1 cinnamon stick",
+      "1 star anise"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "green chili"
+    ],
+    "instructions": [
+      "Brown sliced onion with cinnamon and star anise. Add beef, chili, ginger and garlic. Fry until the spices cling.",
+      "Add 2 cups salted water and simmer covered for 70 minutes. Add potato wedges and cook until beef is tender and potato nearly soft.",
+      "Separate and measure broth, topping up to 1½ cups with water. Bring broth to a boil with rinsed rice, beef and potato.",
+      "Cover and cook on low for 16–18 minutes until absorbed. Rest covered for 10 minutes and remove whole spices."
+    ],
+    "image": "sylheti-beef-akhni.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Fish Biryani",
+    "aliases": [
+      "Indian fish biryani",
+      "মাছের বিরিয়ানি",
+      "Machli Biryani",
+      "Fish Biriyani"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 60,
+    "servings": 2,
+    "required": [
+      "fish",
+      "rice",
+      "onion",
+      "yogurt"
+    ],
+    "primary": [
+      "fish",
+      "rice"
+    ],
+    "secondary": [
+      "onion",
+      "yogurt"
+    ],
+    "amounts": {
+      "fish": "2 firm fish steaks",
+      "rice": "1 cup basmati rice",
+      "onion": "1 onion",
+      "yogurt": "⅓ cup plain yogurt"
+    },
+    "spices": [
+      "biryani masala",
+      "turmeric",
+      "chili powder",
+      "ginger paste"
+    ],
+    "seasoning": [
+      "1 tsp biryani masala",
+      "½ tsp turmeric",
+      "½ tsp chili powder",
+      "1 tsp ginger paste"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "instructions": [
+      "Season fish with turmeric, chili and salt. Pan-fry in oil until golden on both sides and transfer to a plate.",
+      "Brown sliced onion. Reserve half. Stir in ginger and biryani masala, lower heat and gradually add whisked yogurt. Reduce to a thick sauce.",
+      "Parboil rinsed rice in ample salted water for about 6 minutes until firm in the center. Drain.",
+      "Nestle fish in the masala. Layer rice and onions over it with 3 tbsp water. Seal and steam on low for 15–18 minutes until rice is tender and fish reaches 63°C."
+    ],
+    "image": "fish-biryani.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Fish Pulao",
+    "aliases": [
+      "Indian fish pilaf",
+      "মাছের পোলাও",
+      "Machli Pulao",
+      "Fish Pulav"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 40,
+    "servings": 2,
+    "required": [
+      "fish",
+      "rice"
+    ],
+    "primary": [
+      "fish",
+      "rice"
+    ],
+    "secondary": [],
+    "amounts": {
+      "fish": "250 g boneless white fish",
+      "rice": "1 cup basmati rice"
+    },
+    "spices": [
+      "turmeric",
+      "cumin seeds",
+      "cloves",
+      "grated ginger"
+    ],
+    "seasoning": [
+      "½ tsp turmeric",
+      "1 tsp cumin seeds",
+      "2 cloves",
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "peas",
+      "cilantro"
+    ],
+    "instructions": [
+      "Cut fish into large cubes, season with salt and turmeric and sear briefly on both sides in oil. Lift out.",
+      "Bloom cumin, cloves and ginger in the same pot. Add rinsed rice and stir for 1 minute. Add 1½ cups hot salted water and bring to a boil.",
+      "Cover and simmer gently for 8 minutes. Place fish and optional peas on top. Steam covered for 9–12 minutes until fish reaches 63°C and rice is tender. Rest 5 minutes."
+    ],
+    "image": "fish-pulao.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Sindhi Beef Biryani",
+    "aliases": [
+      "Sindhi beef and potato biryani",
+      "সিন্ধি বিফ বিরিয়ানি",
+      "Sindhi Biryani Beef"
+    ],
+    "cuisine": "Pakistani",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Hard",
+    "minutes": 140,
+    "servings": 2,
+    "required": [
+      "beef",
+      "rice",
+      "potato",
+      "onion",
+      "tomato",
+      "prune"
+    ],
+    "primary": [
+      "beef",
+      "rice"
+    ],
+    "secondary": [
+      "potato",
+      "onion",
+      "tomato",
+      "prune"
+    ],
+    "amounts": {
+      "beef": "350 g beef cubes",
+      "rice": "1 cup basmati rice",
+      "potato": "1 large potato",
+      "onion": "1 onion",
+      "tomato": "2 tomatoes",
+      "prune": "4 pitted prunes"
+    },
+    "spices": [
+      "biryani masala",
+      "ginger paste",
+      "garlic paste",
+      "green chilies"
+    ],
+    "seasoning": [
+      "1 tbsp biryani masala",
+      "1 tsp ginger paste",
+      "1 tsp garlic paste",
+      "2 green chilies"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "instructions": [
+      "Brown thinly sliced onion in oil. Set aside half and fry beef, ginger, garlic and masala in the rest. Add diced tomatoes, salt and 1 cup water.",
+      "Cover and simmer for 70 minutes, adding water if needed. Add potato wedges, prunes and slit chilies. Simmer until meat is tender and gravy thick.",
+      "Boil rinsed rice in salted water for 6 minutes and drain. Layer over beef, topping with fried onion and optional mint.",
+      "Sprinkle on 3 tbsp hot water. Cover tightly and steam on low for 20 minutes until tender. Rest for 10 minutes."
+    ],
+    "image": "sindhi-beef-biryani.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Lamb Mandi",
+    "aliases": [
+      "Yemeni lamb mandi",
+      "ল্যাম্ব মান্দি",
+      "Mandi Lahm",
+      "مندي لحم"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 165,
+    "servings": 2,
+    "required": [
+      "lamb",
+      "rice"
+    ],
+    "primary": [
+      "lamb",
+      "rice"
+    ],
+    "secondary": [],
+    "amounts": {
+      "lamb": "2 small lamb shanks",
+      "rice": "1 cup basmati rice"
+    },
+    "spices": [
+      "ground coriander",
+      "black pepper",
+      "cumin",
+      "turmeric",
+      "cardamom pods"
+    ],
+    "seasoning": [
+      "1 tsp ground coriander",
+      "½ tsp black pepper",
+      "½ tsp cumin",
+      "½ tsp turmeric",
+      "3 cardamom pods"
+    ],
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "toasted almonds"
+    ],
+    "instructions": [
+      "Rub lamb with oil, ground spices and salt. Place on a rack above an ovenproof pan with cardamom and 3 cups boiling water. Seal the pan and rack together with foil.",
+      "Roast at 180°C for about 2 hours until fork-tender. Keep liquid in the pan by topping up when needed.",
+      "Measure 1½ cups strained roasting broth into a saucepan. Bring to a boil with rinsed rice. Cover and simmer on low for 16 minutes.",
+      "Brown the lamb uncovered at 220°C for 8 minutes. Rest the rice covered for 5 minutes, then arrange lamb on top."
+    ],
+    "image": "lamb-mandi.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Lamb Mansaf",
+    "aliases": [
+      "Jordanian lamb in jameed sauce",
+      "ল্যাম্ব মানসাফ",
+      "Mansaf Lahme",
+      "منسف أردني"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 130,
+    "servings": 2,
+    "required": [
+      "lamb",
+      "rice",
+      "jameed",
+      "pita"
+    ],
+    "primary": [
+      "lamb",
+      "rice",
+      "jameed"
+    ],
+    "secondary": [
+      "pita"
+    ],
+    "amounts": {
+      "lamb": "400 g lamb shoulder",
+      "rice": "1 cup rice",
+      "jameed": "1 cup reconstituted jameed",
+      "pita": "1 thin flatbread"
+    },
+    "spices": [
+      "cardamom pods",
+      "bay leaf"
+    ],
+    "seasoning": [
+      "3 cardamom pods",
+      "1 bay leaf"
+    ],
+    "pantry": [
+      "1 tbsp ghee"
+    ],
+    "optional": [
+      "almonds"
+    ],
+    "instructions": [
+      "Simmer lamb chunks with bay and cardamom in water to cover until fork-tender, about 90 minutes. Strain and save broth.",
+      "Whisk prepared jameed with 1 cup broth over medium heat until smooth and gently bubbling. Add lamb and simmer for 15 minutes. Taste before salting.",
+      "Cook rinsed rice with ghee and water according to the packet. Tear bread over a platter and moisten with jameed sauce.",
+      "Spoon rice and lamb over the bread. Ladle on more sauce and top with toasted almonds if desired."
+    ],
+    "image": "lamb-mansaf.webp",
+    "rice_state": "dry"
+  },
+  {
+    "name": "Sayadieh",
+    "aliases": [
+      "Lebanese fish and onion rice",
+      "সায়াদিয়া মাছ ভাত",
+      "Sayadiya",
+      "صيادية السمك"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 60,
+    "servings": 2,
+    "required": [
+      "fish",
+      "rice",
+      "onion"
+    ],
+    "primary": [
+      "fish",
+      "rice"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "amounts": {
+      "fish": "300 g firm white fish",
+      "rice": "1 cup basmati rice",
+      "onion": "2 onions"
+    },
+    "spices": [
+      "cumin",
+      "coriander",
+      "cinnamon"
+    ],
+    "seasoning": [
+      "1 tsp cumin",
+      "½ tsp coriander",
+      "¼ tsp cinnamon"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "pine nuts"
+    ],
+    "instructions": [
+      "Slowly caramelize thinly sliced onions in oil until dark brown, about 25 minutes. Reserve a third.",
+      "Blend remaining onions with 1½ cups water and spices. Simmer with salt and rinsed rice, covered on low for 16 minutes.",
+      "Season fish with salt and pan-fry in a lightly oiled skillet until flaky and 63°C inside. Lay over the rested rice and scatter with reserved onion."
+    ],
+    "image": "sayadieh.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Shrimp Machboos",
+    "aliases": [
+      "Gulf spiced shrimp rice",
+      "চিংড়ি মাচবুস",
+      "Machboos Rubyan",
+      "مجبوس روبيان"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 50,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "rice",
+      "tomato",
+      "onion"
+    ],
+    "primary": [
+      "shrimp",
+      "rice"
+    ],
+    "secondary": [
+      "tomato",
+      "onion"
+    ],
+    "amounts": {
+      "shrimp": "250 g shell-on shrimp",
+      "rice": "1 cup basmati rice",
+      "tomato": "1 tomato",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "pierced dried lime",
+      "baharat",
+      "turmeric"
+    ],
+    "seasoning": [
+      "1 pierced dried lime",
+      "1 tsp baharat",
+      "½ tsp turmeric"
+    ],
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "instructions": [
+      "Peel shrimp. Simmer shells with dried lime and 2 cups water for 15 minutes. Strain and measure 1½ cups broth.",
+      "Brown chopped onion in oil. Add spices and grated tomato and cook until almost dry. Sauté shrimp in this mixture until opaque throughout, then lift shrimp out.",
+      "Add rinsed rice, salt and broth. Cover and simmer on low for 16 minutes. Return shrimp, cover and rest for 5 minutes."
+    ],
+    "image": "shrimp-machboos.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Malabar Prawn Biryani",
+    "aliases": [
+      "Kerala shrimp biryani",
+      "মালাবার চিংড়ি বিরিয়ানি",
+      "Chemmeen Biryani"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 55,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "rice",
+      "onion",
+      "tomato"
+    ],
+    "primary": [
+      "shrimp",
+      "rice"
+    ],
+    "secondary": [
+      "onion",
+      "tomato"
+    ],
+    "amounts": {
+      "shrimp": "250 g peeled shrimp",
+      "rice": "1 cup jeerakasala rice",
+      "onion": "2 onions",
+      "tomato": "1 tomato"
+    },
+    "spices": [
+      "ginger garlic paste",
+      "turmeric",
+      "garam masala",
+      "curry leaves"
+    ],
+    "seasoning": [
+      "1 tsp ginger garlic paste",
+      "½ tsp turmeric",
+      "1 tsp garam masala",
+      "6 curry leaves"
+    ],
+    "pantry": [
+      "2 tbsp ghee",
+      "salt"
+    ],
+    "optional": [
+      "cashew"
+    ],
+    "instructions": [
+      "Fry 1 sliced onion in ghee until crisp. Lift out and toast rinsed rice in the flavored ghee. Add 1½ cups salted water and simmer covered for 12 minutes.",
+      "In a skillet soften the other chopped onion with curry leaves and ginger garlic paste. Add tomato and ground spices and cook to a thick paste.",
+      "Toss in shrimp and cook until opaque. Cover with the partly cooked rice and fried onions. Sprinkle with 2 tbsp water, seal and steam on low for 8 minutes until tender."
+    ],
+    "image": "malabar-prawn-biryani.webp",
+    "rice_state": "dry"
+  },
+  {
+    "name": "Goan Prawn Pulao",
+    "aliases": [
+      "Goan shrimp coconut rice",
+      "গোয়ান চিংড়ি পোলাও",
+      "Goan Prawn Pulav"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 40,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "rice",
+      "coconut milk",
+      "tomato"
+    ],
+    "primary": [
+      "shrimp",
+      "rice"
+    ],
+    "secondary": [
+      "coconut milk",
+      "tomato"
+    ],
+    "amounts": {
+      "shrimp": "220 g shrimp",
+      "rice": "1 cup basmati rice",
+      "coconut milk": "¾ cup coconut milk",
+      "tomato": "1 tomato"
+    },
+    "spices": [
+      "cloves",
+      "turmeric",
+      "ginger garlic paste"
+    ],
+    "seasoning": [
+      "2 cloves",
+      "½ tsp turmeric",
+      "1 tsp ginger garlic paste"
+    ],
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "peas"
+    ],
+    "instructions": [
+      "Heat oil with cloves and ginger garlic paste. Add diced tomato and turmeric and cook until pulpy.",
+      "Sauté peeled shrimp in the mixture until opaque and remove. Add rinsed rice, coconut milk, ¾ cup water and salt. Bring to a gentle boil.",
+      "Cover and cook on low for 15 minutes, adding optional peas for the final 5 minutes. Fold in shrimp and let stand covered for 5 minutes."
+    ],
+    "image": "goan-prawn-pulao.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Chingri Bhorta",
+    "aliases": [
+      "Spicy mashed shrimp",
+      "চিংড়ি ভর্তা",
+      "Chingri Vorta"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 20,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "onion"
+    ],
+    "primary": [
+      "shrimp"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "amounts": {
+      "shrimp": "200 g peeled small shrimp",
+      "onion": "½ onion"
+    },
+    "spices": [
+      "dried chilies",
+      "garlic cloves"
+    ],
+    "seasoning": [
+      "2 dried chilies",
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "1 tbsp cooking oil",
+      "salt"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "instructions": [
+      "Toast chilies and garlic in oil until fragrant and lift out. Fry shrimp in the same pan until opaque throughout and lightly browned.",
+      "Pound garlic and chilies with salt. Roughly crush the cooked shrimp into the mixture, keeping some texture.",
+      "Knead in thinly sliced onion and the reserved fragrant oil. Shape into small mounds and serve."
+    ],
+    "image": "chingri-bhorta.webp"
+  },
+  {
+    "name": "Chicken Thukpa",
+    "aliases": [
+      "Himalayan chicken noodle soup",
+      "চিকেন থুকপা",
+      "Chicken Thukpa Soup"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 40,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "noodle",
+      "cabbage",
+      "carrot",
+      "tomato"
+    ],
+    "primary": [
+      "chicken",
+      "noodle"
+    ],
+    "secondary": [
+      "cabbage",
+      "carrot",
+      "tomato"
+    ],
+    "amounts": {
+      "chicken": "250 g boneless chicken thighs",
+      "noodle": "150 g wheat noodles",
+      "cabbage": "1 cup shredded cabbage",
+      "carrot": "1 carrot",
+      "tomato": "1 tomato"
+    },
+    "spices": [
+      "ginger",
+      "garlic cloves",
+      "cumin",
+      "turmeric"
+    ],
+    "seasoning": [
+      "1 tsp ginger",
+      "2 garlic cloves",
+      "½ tsp cumin",
+      "¼ tsp turmeric"
+    ],
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "instructions": [
+      "Soften minced garlic, ginger and spices in oil. Add grated tomato and cook until thick.",
+      "Pour in 4 cups water and season. Add chicken and simmer until it reaches 74°C, about 15–20 minutes. Remove and shred.",
+      "Boil noodles separately according to the package and drain. Simmer carrot strips and cabbage in the broth for 4 minutes.",
+      "Return chicken to the soup, bring to a simmer and ladle over the noodles."
+    ],
+    "image": "chicken-thukpa.webp",
+    "varieties": {
+      "noodle": "wheat noodle"
+    }
+  },
+  {
+    "name": "Khao Soi Gai",
+    "aliases": [
+      "Northern Thai chicken curry noodles",
+      "চিকেন খাও সোই",
+      "Chicken Khao Soi"
+    ],
+    "cuisine": "Thai",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 45,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "noodle",
+      "coconut milk",
+      "red curry paste"
+    ],
+    "primary": [
+      "chicken",
+      "noodle"
+    ],
+    "secondary": [
+      "coconut milk",
+      "red curry paste"
+    ],
+    "amounts": {
+      "chicken": "2 chicken drumsticks",
+      "noodle": "160 g egg noodles",
+      "coconut milk": "1 cup coconut milk",
+      "red curry paste": "2 tbsp Thai red curry paste"
+    },
+    "spices": [
+      "curry powder",
+      "turmeric"
+    ],
+    "seasoning": [
+      "1 tsp curry powder",
+      "½ tsp turmeric"
+    ],
+    "pantry": [
+      "oil for frying",
+      "1 tbsp fish sauce",
+      "1 tsp sugar"
+    ],
+    "optional": [
+      "lime",
+      "pickled mustard greens"
+    ],
+    "instructions": [
+      "Boil noodles until just tender. Drain, dry a small handful thoroughly and shallow-fry it until crisp. Reserve the remaining noodles.",
+      "Cook curry paste with curry powder, turmeric and ¼ cup coconut milk until fragrant. Add chicken, remaining coconut milk and 1½ cups water.",
+      "Simmer gently for 25–30 minutes until chicken reaches 74°C. Season with fish sauce and sugar.",
+      "Divide soft noodles between bowls. Add chicken and curry broth and top with crisp noodles."
+    ],
+    "image": "khao-soi-gai.webp",
+    "varieties": {
+      "noodle": "wheat noodle"
+    }
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "aliases": [
+      "Classic chicken noodle soup",
+      "চিকেন নুডলস স্যুপ",
+      "Chicken Egg Noodle Soup"
+    ],
+    "cuisine": "Western",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 45,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "noodle",
+      "carrot",
+      "celery",
+      "onion"
+    ],
+    "primary": [
+      "chicken",
+      "noodle"
+    ],
+    "secondary": [
+      "carrot",
+      "celery",
+      "onion"
+    ],
+    "amounts": {
+      "chicken": "300 g chicken thighs",
+      "noodle": "100 g egg noodles",
+      "carrot": "1 carrot",
+      "celery": "2 celery stalks",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "bay leaf",
+      "thyme",
+      "black pepper"
+    ],
+    "seasoning": [
+      "1 bay leaf",
+      "½ tsp thyme",
+      "black pepper"
+    ],
+    "pantry": [
+      "1 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "parsley"
+    ],
+    "instructions": [
+      "Soften diced onion, carrot and celery in oil for 6 minutes. Add bay leaf, thyme, chicken and 5 cups water.",
+      "Simmer covered for 20–25 minutes until chicken reaches 74°C. Lift out chicken, remove any bones and shred. Discard bay leaf.",
+      "Simmer noodles in the broth until tender according to the package. Return meat and season with salt and pepper."
+    ],
+    "image": "chicken-noodle-soup.webp",
+    "varieties": {
+      "noodle": "wheat noodle"
+    }
+  },
+  {
+    "name": "Chicken Noodle Cutlets",
+    "aliases": [
+      "Chicken noodle patties",
+      "চিকেন নুডলস কাটলেট",
+      "Chicken Noodles Kabab"
+    ],
+    "cuisine": "Pakistani",
+    "meals": [
+      "Snacks"
+    ],
+    "difficulty": "Medium",
+    "minutes": 45,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "noodle",
+      "potato",
+      "egg",
+      "bread"
+    ],
+    "primary": [
+      "chicken",
+      "noodle"
+    ],
+    "secondary": [
+      "potato",
+      "egg",
+      "bread"
+    ],
+    "amounts": {
+      "chicken": "150 g cooked shredded chicken",
+      "noodle": "80 g wheat noodles",
+      "potato": "1 large potato",
+      "egg": "1 egg",
+      "bread": "2 slices bread"
+    },
+    "spices": [
+      "black pepper",
+      "chopped green chili"
+    ],
+    "seasoning": [
+      "½ tsp black pepper",
+      "1 chopped green chili"
+    ],
+    "pantry": [
+      "cooking oil",
+      "salt"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "instructions": [
+      "Boil peeled potato chunks until tender. Drain and mash. Cook noodles separately, drain and snip into short lengths.",
+      "Combine chicken, potato, noodles, salt, chili and pepper. Form six flat oval patties and chill for 10 minutes.",
+      "Pulse bread into crumbs. Dip each patty in beaten egg and coat with crumbs. Shallow-fry over medium heat until golden and the centers reach 74°C."
+    ],
+    "image": "chicken-noodle-cutlets.webp",
+    "varieties": {
+      "noodle": "wheat noodle"
+    }
+  },
+  {
+    "name": "Warak Enab",
+    "aliases": [
+      "Beef and rice stuffed grape leaves",
+      "গরুর মাংস ও ভাতের আঙুর পাতার রোল",
+      "Warak Inab",
+      "ورق عنب باللحمة"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Hard",
+    "minutes": 100,
+    "servings": 2,
+    "required": [
+      "ground beef",
+      "rice",
+      "grape leaves",
+      "lemon"
+    ],
+    "primary": [
+      "ground beef",
+      "rice"
+    ],
+    "secondary": [
+      "grape leaves",
+      "lemon"
+    ],
+    "amounts": {
+      "ground beef": "180 g ground beef",
+      "rice": "½ cup short grain rice",
+      "grape leaves": "24 preserved grape leaves",
+      "lemon": "1 lemon"
+    },
+    "spices": [
+      "allspice",
+      "cinnamon"
+    ],
+    "seasoning": [
+      "½ tsp allspice",
+      "¼ tsp cinnamon"
+    ],
+    "pantry": [
+      "1 tbsp olive oil",
+      "salt"
+    ],
+    "optional": [
+      "mint"
+    ],
+    "instructions": [
+      "Rinse the leaves and remove thick stems. Mix drained rinsed raw rice with beef, spices, oil and a little salt.",
+      "Place a small spoonful on the veined side of each leaf. Fold in the sides and roll loosely to leave room for the rice.",
+      "Pack seam side down in a snug pot. Add lemon juice and water just to cover. Weight with a small heatproof plate.",
+      "Simmer covered for 55–70 minutes, checking liquid occasionally. Rice should be tender and beef at least 71°C. Rest 10 minutes."
+    ],
+    "image": "warak-enab.webp",
+    "rice_state": "dry"
+  },
+  {
+    "name": "Kabuli Pulao",
+    "aliases": [
+      "Afghan lamb and carrot pilaf",
+      "কাবুলি পোলাও",
+      "Qabili Palau"
+    ],
+    "cuisine": "Afghan",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 125,
+    "servings": 2,
+    "required": [
+      "lamb",
+      "rice",
+      "carrot",
+      "raisin",
+      "onion"
+    ],
+    "primary": [
+      "lamb",
+      "rice"
+    ],
+    "secondary": [
+      "carrot",
+      "raisin",
+      "onion"
+    ],
+    "amounts": {
+      "lamb": "350 g lamb shoulder",
+      "rice": "1 cup basmati rice",
+      "carrot": "2 carrots",
+      "raisin": "¼ cup raisins",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "cumin",
+      "cardamom"
+    ],
+    "seasoning": [
+      "1 tsp cumin",
+      "½ tsp cardamom"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "1 tsp sugar",
+      "salt"
+    ],
+    "optional": [
+      "almond"
+    ],
+    "instructions": [
+      "Brown sliced onion and lamb chunks in half the oil. Add 2 cups water and salt. Cover and simmer for 75–90 minutes until tender.",
+      "Fry thin carrot matchsticks in remaining oil with sugar until glossy. Toss in raisins until plump and set aside.",
+      "Measure 1½ cups lamb broth, topping up as needed. Combine with rinsed rice, cumin, cardamom and meat. Bring to a boil.",
+      "Top with the carrot mixture. Cover and cook on low for 16 minutes. Rest 10 minutes before lifting the rice onto a platter."
+    ],
+    "image": "kabuli-pulao.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Fish Moilee",
+    "aliases": [
+      "Kerala fish coconut curry",
+      "কেরালা ফিশ মলি",
+      "Fish Molee"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 35,
+    "servings": 2,
+    "required": [
+      "fish",
+      "coconut milk",
+      "tomato",
+      "onion"
+    ],
+    "primary": [
+      "fish"
+    ],
+    "secondary": [
+      "coconut milk",
+      "tomato",
+      "onion"
+    ],
+    "amounts": {
+      "fish": "300 g white fish steaks",
+      "coconut milk": "1 cup coconut milk",
+      "tomato": "1 tomato",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "turmeric",
+      "ginger strips",
+      "green chilies",
+      "curry leaves"
+    ],
+    "seasoning": [
+      "½ tsp turmeric",
+      "1 tsp ginger strips",
+      "2 green chilies",
+      "8 curry leaves"
+    ],
+    "pantry": [
+      "1 tbsp coconut oil",
+      "salt"
+    ],
+    "optional": [
+      "lime"
+    ],
+    "instructions": [
+      "Rub fish with turmeric and salt. Lightly sear both sides in coconut oil and set aside.",
+      "Soften sliced onion with ginger, slit chilies and curry leaves without browning. Add ½ cup coconut milk diluted with ½ cup water.",
+      "Return fish with tomato slices. Simmer gently for 8–12 minutes until the fish flakes and reaches 63°C. Swirl in remaining coconut milk and warm without boiling."
+    ],
+    "image": "fish-moilee.webp"
+  },
+  {
+    "name": "Salmon Onigiri",
+    "aliases": [
+      "Salmon rice balls",
+      "স্যামন রাইস বল",
+      "Sake Onigiri"
+    ],
+    "cuisine": "Japanese",
+    "meals": [
+      "Snacks",
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 25,
+    "servings": 2,
+    "required": [
+      "fish",
+      "rice",
+      "nori"
+    ],
+    "primary": [
+      "fish",
+      "rice"
+    ],
+    "secondary": [
+      "nori"
+    ],
+    "amounts": {
+      "fish": "120 g boneless salmon",
+      "rice": "2 cups freshly cooked Japanese short grain rice",
+      "nori": "1 sheet nori"
+    },
+    "spices": [
+      "pinch of black pepper"
+    ],
+    "seasoning": [
+      "pinch of black pepper"
+    ],
+    "pantry": [
+      "salt"
+    ],
+    "optional": [
+      "sesame"
+    ],
+    "instructions": [
+      "Season salmon with salt and pepper. Cook in a nonstick skillet over medium heat until it reaches 63°C and flakes. Check for bones and flake.",
+      "With lightly salted wet hands, flatten a quarter of the warm rice. Place salmon in the middle and enclose it with rice.",
+      "Press gently into a triangle and repeat to make four. Cut nori into strips and wrap each rice ball just before serving."
+    ],
+    "image": "salmon-onigiri.webp",
+    "rice_state": "cooked"
+  },
+  {
+    "name": "Beef Bibimbap",
+    "aliases": [
+      "Korean mixed rice with beef",
+      "বিফ বিবিমবাপ",
+      "Soegogi Bibimbap"
+    ],
+    "cuisine": "Korean",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 35,
+    "servings": 2,
+    "required": [
+      "beef",
+      "rice",
+      "spinach",
+      "carrot",
+      "egg",
+      "gochujang"
+    ],
+    "primary": [
+      "beef",
+      "rice"
+    ],
+    "secondary": [
+      "spinach",
+      "carrot",
+      "egg",
+      "gochujang"
+    ],
+    "amounts": {
+      "beef": "180 g thinly sliced steak",
+      "rice": "2 cups cooked rice",
+      "spinach": "150 g spinach",
+      "carrot": "1 carrot",
+      "egg": "2 eggs",
+      "gochujang": "2 tbsp gochujang"
+    },
+    "spices": [
+      "minced garlic clove"
+    ],
+    "seasoning": [
+      "1 minced garlic clove"
+    ],
+    "pantry": [
+      "1 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tsp cooking oil"
+    ],
+    "optional": [
+      "sesame"
+    ],
+    "instructions": [
+      "Blanch spinach, drain and season with garlic and half the sesame oil. Sauté carrot matchsticks in cooking oil until barely tender.",
+      "Sear beef with soy sauce to 63°C and rest for 3 minutes. Fry eggs until whites and yolks are firm.",
+      "Divide hot rice between bowls, reheating leftovers to 74°C. Arrange vegetables and beef separately over rice. Top with eggs, gochujang and remaining sesame oil. Mix before eating."
+    ],
+    "image": "beef-bibimbap.webp",
+    "rice_state": "cooked"
+  },
+  {
+    "name": "Tahchin Morgh",
+    "aliases": [
+      "Persian chicken rice cake",
+      "ইরানি চিকেন তাহচিন",
+      "Chicken Tahchin"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 85,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "rice",
+      "yogurt",
+      "egg"
+    ],
+    "primary": [
+      "chicken",
+      "rice"
+    ],
+    "secondary": [
+      "yogurt",
+      "egg"
+    ],
+    "amounts": {
+      "chicken": "180 g cooked shredded chicken",
+      "rice": "1 cup basmati rice",
+      "yogurt": "½ cup thick yogurt",
+      "egg": "1 egg"
+    },
+    "spices": [
+      "generous pinch saffron"
+    ],
+    "seasoning": [
+      "1 generous pinch saffron"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "barberries"
+    ],
+    "instructions": [
+      "Heat oven to 190°C. Steep crushed saffron in 2 tbsp hot water. Parboil rinsed rice in salted water for 6 minutes and drain.",
+      "Whisk egg with yogurt, saffron water and half the oil. Fold in rice. Oil an 18 cm baking dish and press half the rice into it.",
+      "Layer in chicken, leaving a narrow border. Press remaining rice over the top. Cover and bake for 45 minutes.",
+      "Uncover and bake for another 10–15 minutes until the edges are crisp and the center reaches 74°C. Rest for 10 minutes and invert onto a plate."
+    ],
+    "image": "tahchin-morgh.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "rice": "basmati rice"
+    }
+  },
+  {
+    "name": "Patlican Kebabi",
+    "aliases": [
+      "Turkish lamb and eggplant kebab",
+      "বেগুন ও ভেড়ার কাবাব",
+      "Eggplant Kebab"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 65,
+    "servings": 2,
+    "required": [
+      "ground lamb",
+      "eggplant",
+      "tomato"
+    ],
+    "primary": [
+      "ground lamb",
+      "eggplant"
+    ],
+    "secondary": [
+      "tomato"
+    ],
+    "amounts": {
+      "ground lamb": "300 g ground lamb",
+      "eggplant": "2 narrow eggplants",
+      "tomato": "2 tomatoes"
+    },
+    "spices": [
+      "paprika",
+      "black pepper"
+    ],
+    "seasoning": [
+      "1 tsp paprika",
+      "½ tsp black pepper"
+    ],
+    "pantry": [
+      "1 tbsp olive oil",
+      "salt"
+    ],
+    "optional": [
+      "green pepper"
+    ],
+    "instructions": [
+      "Heat oven to 210°C. Cut eggplants into thick rounds and brush with olive oil.",
+      "Knead lamb with salt and spices. Form small patties the same diameter as the rounds. Alternate patties and eggplant upright in a snug baking dish.",
+      "Tuck tomato wedges around the edges. Cover and bake for 30 minutes. Uncover and roast until eggplant is soft and lamb reaches 71°C, about 15 minutes more."
+    ],
+    "image": "patlican-kebabi.webp"
+  },
+  {
+    "name": "Koshari",
+    "aliases": [
+      "Egyptian lentil rice and pasta",
+      "মিশরীয় কোশারি",
+      "Kushari"
+    ],
+    "cuisine": "Middle Eastern",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 55,
+    "servings": 2,
+    "required": [
+      "rice",
+      "lentil",
+      "pasta",
+      "chickpea",
+      "onion",
+      "tomato"
+    ],
+    "primary": [
+      "rice",
+      "lentil",
+      "pasta",
+      "chickpea"
+    ],
+    "secondary": [
+      "onion",
+      "tomato"
+    ],
+    "amounts": {
+      "rice": "½ cup rice",
+      "lentil": "⅓ cup whole brown lentils",
+      "pasta": "80 g macaroni",
+      "chickpea": "½ cup cooked chickpeas",
+      "onion": "1 large onion",
+      "tomato": "3 tomatoes"
+    },
+    "spices": [
+      "garlic cloves",
+      "cumin",
+      "chili flakes"
+    ],
+    "seasoning": [
+      "2 garlic cloves",
+      "½ tsp cumin",
+      "¼ tsp chili flakes"
+    ],
+    "pantry": [
+      "3 tbsp oil",
+      "1 tbsp vinegar",
+      "salt"
+    ],
+    "optional": [],
+    "instructions": [
+      "Fry thin onion slices in oil until crisp. Drain and save the oil. Simmer lentils in water for 15 minutes and drain.",
+      "Toast rinsed rice in half the onion oil. Add lentils, salt and 1¼ cups water. Simmer covered for 18 minutes until tender.",
+      "Meanwhile cook macaroni separately and drain. Sizzle garlic, cumin and chili in remaining oil. Add grated tomatoes and vinegar and reduce to a sauce.",
+      "Layer rice and lentils, macaroni and warm chickpeas. Spoon over the sauce and finish with crisp onions."
+    ],
+    "image": "koshari.webp",
+    "rice_state": "dry",
+    "varieties": {
+      "lentil": "brown lentil"
+    }
+  },
+  {
+    "name": "Beef Chop",
+    "aliases": [
+      "Bengali beef potato croquettes",
+      "বিফ চপ",
+      "Gorur Mangser Chop"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Snacks"
+    ],
+    "difficulty": "Medium",
+    "minutes": 50,
+    "servings": 2,
+    "required": [
+      "ground beef",
+      "potato",
+      "egg",
+      "bread",
+      "onion"
+    ],
+    "primary": [
+      "ground beef",
+      "potato"
+    ],
+    "secondary": [
+      "egg",
+      "bread",
+      "onion"
+    ],
+    "amounts": {
+      "ground beef": "180 g ground beef",
+      "potato": "3 potatoes",
+      "egg": "1 egg",
+      "bread": "2 slices bread",
+      "onion": "1 small onion"
+    },
+    "spices": [
+      "garam masala",
+      "ginger paste"
+    ],
+    "seasoning": [
+      "½ tsp garam masala",
+      "1 tsp ginger paste"
+    ],
+    "pantry": [
+      "oil for frying",
+      "salt"
+    ],
+    "optional": [
+      "green chili"
+    ],
+    "instructions": [
+      "Boil peeled potato pieces until soft. Drain, mash with salt and cool. Pulse bread into fine crumbs.",
+      "Fry diced onion in a little oil. Add beef, ginger and garam masala. Break up and cook until dry and at least 71°C. Cool slightly.",
+      "Enclose small spoonfuls of beef in potato to make six ovals. Dip in beaten egg, coat with crumbs and shallow-fry until crisp and hot throughout."
+    ],
+    "image": "beef-chop.webp"
+  },
+  {
+    "name": "Macher Matha Diye Mug Dal",
+    "aliases": [
+      "Bengali fish head with mung dal",
+      "মাছের মাথা দিয়ে মুগ ডাল",
+      "Macher Matha Diye Moong Dal"
+    ],
+    "cuisine": "Bangladeshi",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 50,
+    "servings": 2,
+    "required": [
+      "fish",
+      "lentil",
+      "onion"
+    ],
+    "primary": [
+      "fish",
+      "lentil"
+    ],
+    "secondary": [
+      "onion"
+    ],
+    "amounts": {
+      "fish": "1 cleaned split rohu head",
+      "lentil": "¾ cup split mung lentils",
+      "onion": "1 onion"
+    },
+    "spices": [
+      "turmeric",
+      "cumin",
+      "bay leaf",
+      "grated ginger"
+    ],
+    "seasoning": [
+      "½ tsp turmeric",
+      "1 tsp cumin",
+      "1 bay leaf",
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "cilantro"
+    ],
+    "instructions": [
+      "Dry-toast mung lentils until fragrant. Rinse and simmer in 3 cups water with half the turmeric until just soft, about 20 minutes.",
+      "Rub fish head pieces with remaining turmeric and salt. Fry until browned on both sides and transfer to a plate.",
+      "Fry sliced onion, bay leaf, cumin and ginger in the pan. Add lentils and fish head, simmering for another 12–15 minutes until fish reaches 63°C.",
+      "Remove bay leaf. Check carefully for bones before eating."
+    ],
+    "image": "macher-matha-diye-mug-dal.webp",
+    "varieties": {
+      "lentil": "mung dal"
+    }
+  },
+  {
+    "name": "Curd Rice",
+    "aliases": [
+      "South Indian yogurt rice",
+      "দই ভাত",
+      "Thayir Sadam"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Main Meal",
+      "Breakfast"
+    ],
+    "difficulty": "Easy",
+    "minutes": 15,
+    "servings": 2,
+    "required": [
+      "rice",
+      "yogurt"
+    ],
+    "primary": [
+      "rice",
+      "yogurt"
+    ],
+    "secondary": [],
+    "amounts": {
+      "rice": "2 cups cooked soft rice",
+      "yogurt": "1 cup plain yogurt"
+    },
+    "spices": [
+      "mustard seeds",
+      "curry leaves",
+      "grated ginger"
+    ],
+    "seasoning": [
+      "½ tsp mustard seeds",
+      "6 curry leaves",
+      "1 tsp grated ginger"
+    ],
+    "pantry": [
+      "2 tsp oil",
+      "salt"
+    ],
+    "optional": [
+      "pomegranate"
+    ],
+    "instructions": [
+      "Lightly mash freshly cooked rice and let it cool until no longer hot.",
+      "Whisk yogurt with salt and stir into rice, adding a splash of water if too thick.",
+      "Heat oil and pop mustard seeds under a lid. Add ginger and curry leaves, then pour the tempering over the rice. Stir and serve promptly."
+    ],
+    "image": "curd-rice.webp",
+    "rice_state": "cooked"
+  },
+  {
+    "name": "Poha Tikki",
+    "aliases": [
+      "Flattened rice potato patties",
+      "চিড়ার টিক্কি",
+      "Poha Cutlet"
+    ],
+    "cuisine": "Indian",
+    "meals": [
+      "Snacks",
+      "Breakfast"
+    ],
+    "difficulty": "Easy",
+    "minutes": 35,
+    "servings": 2,
+    "required": [
+      "flattened rice",
+      "potato"
+    ],
+    "primary": [
+      "flattened rice",
+      "potato"
+    ],
+    "secondary": [],
+    "amounts": {
+      "flattened rice": "1 cup flattened rice",
+      "potato": "2 medium potatoes"
+    },
+    "spices": [
+      "cumin",
+      "green chili",
+      "dried mango powder"
+    ],
+    "seasoning": [
+      "½ tsp cumin",
+      "1 green chili",
+      "½ tsp dried mango powder"
+    ],
+    "pantry": [
+      "2 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "mint chutney"
+    ],
+    "instructions": [
+      "Boil peeled potato chunks for about 15 minutes until tender, drain and mash.",
+      "Rinse flattened rice, drain and rest 5 minutes. Knead into potato with cumin, minced chili, mango powder and salt.",
+      "Shape six small patties. Pan-fry in oil over medium heat for 4 minutes per side until crisp. Serve with optional chutney."
+    ],
+    "image": "poha-tikki.webp"
+  },
+  {
+    "name": "Chicken Pad See Ew",
+    "aliases": [
+      "Thai chicken wide rice noodles",
+      "চিকেন প্যাড সি ইউ",
+      "Pad Si Ew Gai"
+    ],
+    "cuisine": "Thai",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 30,
+    "servings": 2,
+    "required": [
+      "chicken",
+      "noodle",
+      "broccoli",
+      "egg"
+    ],
+    "primary": [
+      "chicken",
+      "noodle"
+    ],
+    "secondary": [
+      "broccoli",
+      "egg"
+    ],
+    "amounts": {
+      "chicken": "220 g sliced chicken thighs",
+      "noodle": "180 g wide rice noodles",
+      "broccoli": "150 g Chinese broccoli",
+      "egg": "1 egg"
+    },
+    "spices": [
+      "minced garlic cloves"
+    ],
+    "seasoning": [
+      "2 minced garlic cloves"
+    ],
+    "pantry": [
+      "2 tbsp soy sauce",
+      "1 tsp dark soy sauce",
+      "1 tsp sugar",
+      "1 tbsp oil"
+    ],
+    "optional": [],
+    "instructions": [
+      "Prepare noodles according to the package and drain. Mix both soy sauces with sugar and 1 tbsp water.",
+      "Stir-fry chicken in hot oil until it reaches 74°C. Add garlic and sliced broccoli stems, followed by the leaves. Cook until crisp-tender.",
+      "Push to one side and scramble the egg until set. Toss in noodles and sauce, pressing briefly against the hot wok to char the edges."
+    ],
+    "image": "chicken-pad-see-ew.webp",
+    "varieties": {
+      "noodle": "rice noodle"
+    }
+  },
+  {
+    "name": "Nasi Goreng Udang",
+    "aliases": [
+      "Indonesian shrimp fried rice",
+      "চিংড়ি নাসি গোরেং",
+      "Prawn Nasi Goreng"
+    ],
+    "cuisine": "Indonesian",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Easy",
+    "minutes": 25,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "rice",
+      "egg",
+      "onion"
+    ],
+    "primary": [
+      "shrimp",
+      "rice"
+    ],
+    "secondary": [
+      "egg",
+      "onion"
+    ],
+    "amounts": {
+      "shrimp": "180 g peeled shrimp",
+      "rice": "2 cups cooked rice",
+      "egg": "2 eggs",
+      "onion": "1 small onion"
+    },
+    "spices": [
+      "garlic cloves",
+      "red chili"
+    ],
+    "seasoning": [
+      "2 garlic cloves",
+      "1 red chili"
+    ],
+    "pantry": [
+      "2 tbsp kecap manis",
+      "1 tbsp oil",
+      "salt"
+    ],
+    "optional": [
+      "cucumber"
+    ],
+    "instructions": [
+      "Fry eggs until whites and yolks are firm and keep warm. Crush onion, garlic and chili into a coarse paste.",
+      "Fry the paste in the remaining oil until fragrant. Add shrimp and stir-fry until opaque and firm.",
+      "Add rice and sweet soy sauce. Stir over high heat until evenly caramelized and heated throughout to 74°C. Top each portion with an egg."
+    ],
+    "image": "nasi-goreng-udang.webp",
+    "rice_state": "cooked"
+  },
+  {
+    "name": "Seafood Paella",
+    "aliases": [
+      "Spanish shrimp and mussel rice",
+      "সামুদ্রিক খাবারের পায়েয়া",
+      "Paella de Marisco"
+    ],
+    "cuisine": "Spanish",
+    "meals": [
+      "Main Meal"
+    ],
+    "difficulty": "Medium",
+    "minutes": 50,
+    "servings": 2,
+    "required": [
+      "shrimp",
+      "mussel",
+      "rice",
+      "tomato",
+      "bell pepper"
+    ],
+    "primary": [
+      "shrimp",
+      "mussel",
+      "rice"
+    ],
+    "secondary": [
+      "tomato",
+      "bell pepper"
+    ],
+    "amounts": {
+      "shrimp": "180 g peeled shrimp",
+      "mussel": "300 g live cleaned mussels",
+      "rice": "1 cup bomba rice",
+      "tomato": "2 tomatoes",
+      "bell pepper": "1 red bell pepper"
+    },
+    "spices": [
+      "saffron",
+      "paprika",
+      "garlic cloves"
+    ],
+    "seasoning": [
+      "1 pinch saffron",
+      "1 tsp paprika",
+      "2 garlic cloves"
+    ],
+    "pantry": [
+      "2 tbsp olive oil",
+      "salt"
+    ],
+    "optional": [
+      "lemon"
+    ],
+    "instructions": [
+      "Discard broken mussels and any open ones that do not close when tapped. Steep saffron in 3 cups hot water.",
+      "Soften pepper strips and garlic in oil in a wide pan. Add grated tomatoes and paprika and cook until thick. Stir in rice and salted saffron water.",
+      "Simmer uncovered without stirring for 12 minutes. Arrange mussels on top. After 4 minutes add shrimp and cook until mussels open, shrimp are opaque and rice is tender, adding hot water as needed.",
+      "Discard unopened mussels. Rest off heat for 5 minutes before serving."
+    ],
+    "image": "seafood-paella.webp",
+    "rice_state": "dry"
+  }
+]

@@ -1,0 +1,408 @@
+{
+  "lamb": ["lamb meat", "lamb shoulder", "lamb chops", "ভেড়ার বাচ্চার মাংস", "ল্যাম্ব"],
+  "mutton": ["sheep meat", "মাটন", "ভেড়ার মাংস"],
+  "goat": ["goat meat", "goat mutton", "mutton (goat)", "khashi", "খাসি", "খাসির মাংস", "ছাগলের মাংস"],
+  "gochujang": ["Korean chili paste", "গোচুজাং"],
+  "celery": ["celery stalks", "সেলারি"],
+  "grape leaves": ["grape leaf", "vine leaves", "আঙুর পাতা"],
+  "nori": ["nori sheets", "নোরি"],
+  "prune": ["prunes", "dried plum", "আলুবোখারা"],
+  "mussel": ["mussels", "ঝিনুক"],
+  "red curry paste": ["Thai red curry paste", "রেড কারি পেস্ট"],
+  "jameed": ["জামিদ"],
+  "broccoli": ["ব্রকলি"],
+  "bean sprout": ["bean sprouts", "mung bean sprouts", "অঙ্কুরিত মুগ"],
+  "pork": ["pork chops", "শূকরের মাংস"],
+  "duck": ["duck meat", "হাঁসের মাংস"],
+  "turkey": ["turkey breast", "টার্কি"],
+  "crab": ["crabs", "কাঁকড়া"],
+  "squid": ["calamari", "স্কুইড"],
+  "lobster": ["lobsters", "লবস্টার"],
+  "apple": [
+    "apples",
+    "আপেল"
+  ],
+  "banana": [
+    "bananas",
+    "kola",
+    "কলা"
+  ],
+  "basil": [
+    "basil leaves",
+    "বেসিল"
+  ],
+  "beef": [
+    "beef steak",
+    "গরুর মাংস",
+    "গরু",
+    "গরুর মাংসের টুকরা"
+  ],
+  "bell pepper": [
+    "capsicum",
+    "capsicums",
+    "bell peppers",
+    "sweet pepper",
+    "ক্যাপসিকাম"
+  ],
+  "black bean": [
+    "black beans",
+    "কালো শিম"
+  ],
+  "bok choy": [
+    "pak choi",
+    "বক চয়"
+  ],
+  "bottle gourd": [
+    "bottle gourds",
+    "lau",
+    "lauki",
+    "লাউ"
+  ],
+  "bread": [
+    "পাউরুটি"
+  ],
+  "butter": [
+    "মাখন"
+  ],
+  "cabbage": [
+    "cabbages",
+    "বাঁধাকপি",
+    "বাধাকপি"
+  ],
+  "carrot": [
+    "carrots",
+    "gajor",
+    "গাজর"
+  ],
+  "cashew": [
+    "cashews",
+    "কাজুবাদাম"
+  ],
+  "cauliflower": [
+    "cauliflowers",
+    "fulkopi",
+    "ফুলকপি"
+  ],
+  "cheese": [
+    "cheeses",
+    "চিজ"
+  ],
+  "chicken": [
+    "chickens",
+    "murgi",
+    "murghi",
+    "মুরগি",
+    "মুরগী",
+    "মুরগির মাংস",
+    "মুরগীর মাংস",
+    "chicken breast",
+    "chicken breasts"
+  ],
+  "chickpea": [
+    "chickpeas",
+    "garbanzo beans",
+    "garbanzo bean",
+    "chana",
+    "ছোলা",
+    "বুট"
+  ],
+  "chickpea flour": [
+    "gram flour",
+    "besan",
+    "বেসন"
+  ],
+  "coconut": [
+    "coconuts",
+    "নারকেল",
+    "নারিকেল"
+  ],
+  "coconut milk": [
+    "নারকেলের দুধ",
+    "নারিকেলের দুধ"
+  ],
+  "corn": [
+    "maize",
+    "sweetcorn",
+    "sweet corn",
+    "ভুট্টা"
+  ],
+  "cracked wheat": [
+    "dalia",
+    "ডালিয়া"
+  ],
+  "cucumber": [
+    "cucumbers",
+    "shosha",
+    "শসা"
+  ],
+  "dried fish": [
+    "shutki",
+    "শুঁটকি",
+    "শুটকি"
+  ],
+  "egg": [
+    "eggs",
+    "dim",
+    "anda",
+    "ডিম"
+  ],
+  "eggplant": [
+    "eggplants",
+    "aubergine",
+    "aubergines",
+    "brinjal",
+    "brinjals",
+    "begun",
+    "বেগুন"
+  ],
+  "feta": [
+    "feta cheese",
+    "ফেটা"
+  ],
+  "fish": [
+    "rohu",
+    "rui",
+    "রুই",
+    "রুই মাছ",
+    "fishes",
+    "mach",
+    "machh",
+    "মাছ"
+  ],
+  "flattened rice": [
+    "chira",
+    "poha",
+    "চিড়া",
+    "চিঁড়া"
+  ],
+  "flour": [
+    "wheat flour",
+    "all purpose flour",
+    "maida",
+    "atta",
+    "ময়দা",
+    "আটা"
+  ],
+  "green banana": [
+    "green bananas",
+    "plantain",
+    "plantains",
+    "কাঁচকলা",
+    "কাঁচা কলা"
+  ],
+  "ground beef": [
+    "minced beef",
+    "beef mince",
+    "গরুর কিমা"
+  ],
+  "ground chicken": [
+    "chicken mince",
+    "minced chicken",
+    "মুরগির কিমা"
+  ],
+  "jaggery": [
+    "gur",
+    "গুড়"
+  ],
+  "kidney bean": [
+    "kidney beans",
+    "rajma",
+    "রাজমা"
+  ],
+  "kimchi": [
+    "কিমচি"
+  ],
+  "lemon": [
+    "lemons",
+    "lebu",
+    "লেবু"
+  ],
+  "lentil": [
+    "lentils",
+    "dal",
+    "dhal",
+    "daal",
+    "ডাল"
+  ],
+  "red lentil": ["মসুর ডাল", "red lentils", "masoor dal", "split red lentils"],
+  "mung dal": ["মুগ ডাল", "moong dal", "split mung lentils"],
+  "brown lentil": ["brown lentils", "whole brown lentils"],
+  "wheat noodle": ["wheat noodles"],
+  "rice noodle": ["rice noodles"],
+  "green curry paste": ["thai green curry paste", "গ্রিন কারি পেস্ট"],
+  "ground lamb": ["minced lamb", "lamb mince"],
+  "goat cheese": ["goats cheese", "goat's cheese", "chèvre"],
+  "brown sugar": ["বাদামি চিনি"],
+  "swiss chard": ["chard"],
+  "dried cranberry": ["dried cranberries"],
+  "lime": [
+    "limes",
+    "পাতিলেবু"
+  ],
+  "mango": [
+    "mangoes",
+    "mangos",
+    "aam",
+    "আম"
+  ],
+  "milk": [
+    "dudh",
+    "দুধ"
+  ],
+  "mozzarella": [
+    "mozzarella cheese",
+    "মোজারেলা"
+  ],
+  "mushroom": [
+    "mushrooms",
+    "মাশরুম"
+  ],
+  "mustard paste": [
+    "সরিষা বাটা",
+    "সর্ষে বাটা"
+  ],
+  "noodle": [
+    "noodles",
+    "নুডলস"
+  ],
+  "oats": [
+    "oat",
+    "rolled oats",
+    "ওটস"
+  ],
+  "okra": [
+    "bhindi",
+    "ladies finger",
+    "ঢেঁড়স",
+    "ঢেঁড়শ"
+  ],
+  "onion": [
+    "onions",
+    "piyaj",
+    "peyaj",
+    "পেঁয়াজ",
+    "পিয়াজ",
+    "পেয়াজ"
+  ],
+  "paneer": [
+    "panir",
+    "পনির"
+  ],
+  "pasta": [
+    "spaghetti",
+    "macaroni",
+    "পাস্তা"
+  ],
+  "peanut": [
+    "peanuts",
+    "groundnuts",
+    "চিনাবাদাম"
+  ],
+  "peanut butter": [
+    "পিনাট বাটার"
+  ],
+  "peas": [
+    "pea",
+    "green peas",
+    "মটরশুঁটি",
+    "মটরশুটি"
+  ],
+  "pineapple": [
+    "pineapples",
+    "আনারস"
+  ],
+  "pita": [
+    "pitas",
+    "pita bread",
+    "পিটা"
+  ],
+  "potato": [
+    "potatoes",
+    "potatos",
+    "aloo",
+    "alu",
+    "আলু"
+  ],
+  "puffed rice": [
+    "muri",
+    "মুড়ি"
+  ],
+  "pumpkin": [
+    "pumpkins",
+    "কুমড়া",
+    "মিষ্টি কুমড়া"
+  ],
+  "raisin": [
+    "raisins",
+    "কিশমিশ"
+  ],
+  "rice": ["white rice"],
+  "dry rice": ["chal", "চাল", "raw rice", "uncooked rice"],
+  "cooked rice": ["bhaat", "bhat", "ভাত", "leftover rice"],
+  "basmati rice": ["basmati", "বাসমতি চাল"],
+  "arborio rice": ["arborio", "risotto rice"],
+  "rice flour": [
+    "চালের গুঁড়া"
+  ],
+  "semolina": [
+    "sooji",
+    "suji",
+    "সুজি"
+  ],
+  "sesame": [
+    "sesame seeds",
+    "তিল"
+  ],
+  "shrimp": [
+    "chingri mach",
+    "shrimps",
+    "prawn",
+    "prawns",
+    "chingri",
+    "চিংড়ি",
+    "চিংড়ি মাছ"
+  ],
+  "spinach": [
+    "palak",
+    "palong",
+    "palong shak",
+    "পালং",
+    "পালং শাক",
+    "পালংশাক"
+  ],
+  "tahini": [
+    "তাহিনি"
+  ],
+  "tamarind": [
+    "তেঁতুল"
+  ],
+  "tofu": [
+    "টোফু"
+  ],
+  "tomato": [
+    "tomatoes",
+    "tomatos",
+    "টমেটো",
+    "টমেটু"
+  ],
+  "tortilla": [
+    "tortillas",
+    "টর্টিলা"
+  ],
+  "vermicelli": [
+    "shemai",
+    "semai",
+    "সেমাই"
+  ],
+  "white pea": [
+    "white peas",
+    "সাদা মটর"
+  ],
+  "yogurt": [
+    "yoghurt",
+    "curd",
+    "doi",
+    "দই",
+    "টক দই"
+  ]
+}

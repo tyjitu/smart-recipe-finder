@@ -1,0 +1,13 @@
+[project]
+name = "smart-recipe-finder"
+version = "4.1.0"
+description = "Discover recipes with the ingredients you have."
+requires-python = ">=3.12,<3.13"
+dependencies = ["streamlit==1.69.0", "requests>=2.34.2,<3", "pillow>=13,<14"]
+
+[dependency-groups]
+dev = ["pytest>=8.4,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
