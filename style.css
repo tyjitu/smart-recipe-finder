@@ -19,17 +19,15 @@ body,.stApp,.stApp :is(p,button,label,summary,input,select,small,[data-baseweb=s
 .brand{display:flex;gap:14px;align-items:center}
 .brand img{width:64px;height:auto;flex:none}
 /* Community Cloud supplies toolbar actions even in minimal mode.
-   The owner-only edit action accompanies Manage app outside the iframe. */
+   Manage app and the visitor badge both sit outside the app iframe. */
 :root{
  --toolbar:env(safe-area-inset-top,0px);
- --manage:0px;
- --dock:calc(var(--manage) + env(safe-area-inset-bottom,0px));
+ --cloud-footer:0px;
+ --dock:calc(var(--cloud-footer) + env(safe-area-inset-bottom,0px));
 }
 :root:has([data-testid=stToolbarActionButton]){
  --toolbar:calc(3.75rem + env(safe-area-inset-top,0px));
-}
-:root:has([data-testid=stToolbarActions] button[aria-label="edit" i]){
- --manage:68px;
+ --cloud-footer:60px;
 }
 [data-testid=stHeader]{height:var(--toolbar);padding-top:env(safe-area-inset-top,0px);background:#faf8ee}
 .stMain{scroll-padding-top:var(--toolbar)}
@@ -110,7 +108,7 @@ a.search{display:flex;justify-content:space-between;gap:8px;padding:12px;backgro
 .brand p{font-size:16px}
 .brand{gap:9px}
 .brand img{width:48px}
-.stMainBlockContainer .st-key-navigation{position:fixed;bottom:var(--manage);left:0;right:0;z-index:99;border-top:1px solid #dfe3d7;background:#fcfaf3;box-shadow:0 -3px 15px #18382408;padding:5px 16px calc(5px + env(safe-area-inset-bottom));justify-content:space-around;gap:8px}
+.stMainBlockContainer .st-key-navigation{position:fixed;bottom:var(--cloud-footer);left:0;right:0;z-index:99;border-top:1px solid #dfe3d7;background:#fcfaf3;box-shadow:0 -3px 15px #18382408;padding:5px 16px calc(5px + env(safe-area-inset-bottom));justify-content:space-around;gap:8px}
 .st-key-navigation>div{flex:1}
 .st-key-navigation button{width:100%;height:57px;gap:1px;padding:4px}
 .st-key-navigation button [data-has-shortcut]{flex-direction:column;gap:1px}
