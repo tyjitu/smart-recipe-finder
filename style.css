@@ -1,7 +1,7 @@
-@font-face{font-family:Poppins;src:url('/app/static/fonts/poppins-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
-@font-face{font-family:Poppins;src:url('/app/static/fonts/poppins-latin-700-normal.woff2') format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:Inter;src:url('/app/static/fonts/inter-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:'Noto Sans Bengali';src:url('/app/static/fonts/noto-sans-bengali-bengali-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Poppins;src:url('app/static/fonts/poppins-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Poppins;src:url('app/static/fonts/poppins-latin-700-normal.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Inter;src:url('app/static/fonts/inter-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Noto Sans Bengali';src:url('app/static/fonts/noto-sans-bengali-bengali-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
 :root{
  --body:Inter,'Noto Sans Bengali','Nirmala UI',sans-serif;
  --heading:Poppins,var(--body);
@@ -18,8 +18,22 @@ body,.stApp,.stApp :is(p,button,label,summary,input,select,small,[data-baseweb=s
 .st-key-navigation button[kind=primary]{box-shadow:inset 0 -3px 0 #21704c}
 .brand{display:flex;gap:14px;align-items:center}
 .brand img{width:64px;height:auto;flex:none}
-[data-testid=stHeader]{height:0;background:transparent}
-.stMainBlockContainer{max-width:1100px;padding:22px 24px 60px}
+/* Community Cloud supplies toolbar actions even in minimal mode.
+   The owner-only edit action accompanies Manage app outside the iframe. */
+:root{
+ --toolbar:env(safe-area-inset-top,0px);
+ --manage:0px;
+ --dock:calc(var(--manage) + env(safe-area-inset-bottom,0px));
+}
+:root:has([data-testid=stToolbarActionButton]){
+ --toolbar:calc(3.75rem + env(safe-area-inset-top,0px));
+}
+:root:has([data-testid=stToolbarActions] button[aria-label="edit" i]){
+ --manage:68px;
+}
+[data-testid=stHeader]{height:var(--toolbar);padding-top:env(safe-area-inset-top,0px);background:#faf8ee}
+.stMain{scroll-padding-top:var(--toolbar)}
+.stMainBlockContainer{max-width:1100px;padding:calc(var(--toolbar) + 22px) 24px max(60px,var(--dock))}
 .stMainBlockContainer [data-testid=stButton] button{min-height:44px;border-radius:12px}
 .stMainBlockContainer button p{font-weight:600}
 .stMainBlockContainer .st-key-mast{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) auto;gap:0}
@@ -33,7 +47,7 @@ body,.stApp,.stApp :is(p,button,label,summary,input,select,small,[data-baseweb=s
 .st-key-navigation button{border:0;background:transparent;color:#52655b}
 .st-key-navigation button[kind=primary]{background:#e1efde;color:#155737}
 .st-key-finder{gap:12px}
-.hero{background:center/cover url('/app/static/feast.webp');display:grid;place-items:center;border-radius:20px;height:clamp(190px,17vw,218px)}
+.hero{background:center/cover url('app/static/feast.webp');display:grid;place-items:center;border-radius:20px;height:clamp(190px,17vw,218px)}
 .hero>div{background:#104d36f5;border-radius:18px;padding:21px 30px;text-align:center;color:white;box-shadow:0 4px 16px #18211b2e}
 .hero h2{font-size:30px;color:white;margin:0}
 .hero p{font-size:18px;margin:6px 0 0;line-height:1.4}
@@ -90,13 +104,13 @@ a.search{display:flex;justify-content:space-between;gap:8px;padding:12px;backgro
 .st-key-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:720px){
-.stMainBlockContainer{padding:14px 14px 26px}
-.stMain{max-height:calc(100dvh - 68px - env(safe-area-inset-bottom));scroll-padding-bottom:12px}
+.stMainBlockContainer{padding:calc(var(--toolbar) + 14px) 14px 26px}
+.stMain{max-height:calc(100dvh - 68px - var(--dock));scroll-padding-bottom:12px}
 .brand h1{font-size:24px}
 .brand p{font-size:16px}
 .brand{gap:9px}
 .brand img{width:48px}
-.stMainBlockContainer .st-key-navigation{position:fixed;bottom:0;left:0;right:0;z-index:99;border-top:1px solid #dfe3d7;background:#fcfaf3;box-shadow:0 -3px 15px #18382408;padding:5px 16px calc(5px + env(safe-area-inset-bottom));justify-content:space-around;gap:8px}
+.stMainBlockContainer .st-key-navigation{position:fixed;bottom:var(--manage);left:0;right:0;z-index:99;border-top:1px solid #dfe3d7;background:#fcfaf3;box-shadow:0 -3px 15px #18382408;padding:5px 16px calc(5px + env(safe-area-inset-bottom));justify-content:space-around;gap:8px}
 .st-key-navigation>div{flex:1}
 .st-key-navigation button{width:100%;height:57px;gap:1px;padding:4px}
 .st-key-navigation button [data-has-shortcut]{flex-direction:column;gap:1px}
@@ -235,7 +249,7 @@ a.search{display:flex;justify-content:space-between;gap:8px;padding:12px;backgro
 .stMainBlockContainer .st-key-mast{grid-template-columns:1fr;gap:12px}
 }
 @media(max-width:720px){
-.stMainBlockContainer .st-key-navigation{gap:2px;padding-inline:4px}
+.stMainBlockContainer .st-key-navigation{gap:2px;padding-inline:max(4px,env(safe-area-inset-left,0px)) max(4px,env(safe-area-inset-right,0px))}
 .st-key-navigation>div{min-width:0;flex:1}
 .st-key-navigation .st-key-nav_Favourites{flex:1.25}
 .stMainBlockContainer .st-key-navigation button{padding:3px 0}

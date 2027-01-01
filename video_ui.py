@@ -38,7 +38,7 @@ def privacy():
 
 def attribution():
     st.html('<a class="youtube-credit" href="https://www.youtube.com/" target="_blank" '
-            'rel="noopener noreferrer"><img src="/app/static/youtube-icon.png" '
+            'rel="noopener noreferrer"><img src="app/static/youtube-icon.png" '
             'height="20" alt="">YouTube</a>')
 
 

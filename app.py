@@ -54,7 +54,7 @@ def tiles(group, key, images):
     with st.container(key=group):
         for i, (label, image) in enumerate(zip(filters[key][1:], images, strict=True)):
             tile = f"{group}_{i}"
-            rules.append(f".st-key-{tile} button {{--photo:url('/app/static/recipes/{image}.webp')}}")
+            rules.append(f".st-key-{tile} button {{--photo:url('app/static/recipes/{image}.webp')}}")
             st.button(label, key=tile, width="stretch", on_click=choose, args=(key, label))
     st.html("<style>" + "".join(rules) + "</style>")
 
@@ -136,7 +136,7 @@ def ingredient_names(recipe, values):
 def dish_image(recipe):
     filename = recipe.get("image")
     if filename and (root / "static" / "recipes" / filename).is_file():
-        st.html(f'<img class="dish" src="/app/static/recipes/{escape(filename)}" '
+        st.html(f'<img class="dish" src="app/static/recipes/{escape(filename)}" '
                 f'alt="{escape(recipe["name"])} (AI-generated)" '
                 'width="440" height="264" loading="lazy" decoding="async">')
 

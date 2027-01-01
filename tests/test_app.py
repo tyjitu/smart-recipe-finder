@@ -1,5 +1,20 @@
 from pathlib import Path
+import re
+from urllib.parse import urljoin
 from streamlit.testing.v1 import AppTest
+
+
+def test_home_assets_follow_cloud_mount():
+    root = Path(__file__).resolve().parents[1]
+    app = AppTest.from_file(str(root / "app.py"), default_timeout=20).run()
+    html = "\n".join(block.proto.body for block in app.get("html"))
+    assets = re.findall(r"""(?:url\(['"]?|src=")(/?app/static/[^'")]+)""", html)
+    assert "app/static/feast.webp" in assets
+    assert len([a for a in assets if a.endswith(".webp")]) == 1 + 4 + 9 + 6
+    assert len([a for a in assets if a.endswith(".woff2")]) == 4
+    for path in assets:
+        assert urljoin("/~/+/", path).startswith("/~/+/app/static/")
+        assert (root / path.removeprefix("app/")).is_file()
 
 
 def click(app, label):
